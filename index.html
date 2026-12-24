@@ -1154,60 +1154,7 @@
     animate();
 
     // ==============================
-    // 3. MUSIC (AUTOPLAY + GIFT OPEN START)
-    // ==============================
-    let audioCtx = null;
-    let chimeTimer = null;
-    let isPlaying = false;
-    const melody = [
-      392, 523.25, 659.25, 587.33, 523.25, 493.88, 392,
-      440, 523.25, 659.25, 783.99, 659.25, 587.33, 523.25
-    ];
-    let noteIdx = 0;
-
-    function playChimeNote() {
-      if (!isPlaying || !audioCtx) return;
-      const now = audioCtx.currentTime;
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = "sine";
-      osc.frequency.setValueAtTime(melody[noteIdx % melody.length], now);
-      gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.exponentialRampToValueAtTime(0.06, now + 0.04);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.9);
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start(now);
-      osc.stop(now + 0.95);
-      noteIdx++;
-      chimeTimer = setTimeout(playChimeNote, 580);
-    }
-
-    function startMusic() {
-      if (isPlaying) return;
-      try {
-        if (!audioCtx) {
-          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        }
-        if (audioCtx.state === "suspended") {
-          audioCtx.resume();
-        }
-        if (audioCtx.state === "running") {
-          isPlaying = true;
-          playChimeNote();
-        }
-      } catch (err) {
-        // Browser blocked autoplay before user gesture; will start when gift is tapped.
-      }
-    }
-
-    // Attempt autoplay immediately if the browser allows it
-    window.addEventListener("load", () => {
-      startMusic();
-    });
-
-    // ==============================
-    // 4. FIRST PAGE GIFT BOX UNWRAP
+    // 3. FIRST PAGE GIFT BOX UNWRAP (YOUTUBE CHRISTMAS MUSIC ONLY)
     // ==============================
     const introScreen = document.getElementById("intro-screen");
     const mainSite = document.getElementById("main-site");
@@ -1217,7 +1164,7 @@
       if (openedIntro) return;
       openedIntro = true;
 
-      // Start cozy YouTube Christmas music (autoplay works on user tap in real browsers/live link)
+      // Play cozy YouTube Christmas music only (no old chime fallback)
       const ytId = "vQi3o5v2Izg";
       let ytFrame = document.getElementById("yt-music-frame");
       if (!ytFrame) {
@@ -1227,18 +1174,9 @@
         ytFrame.height = "1";
         ytFrame.style.cssText = "position:fixed;bottom:0;right:0;opacity:0;pointer-events:none;border:0;";
         ytFrame.allow = "autoplay; encrypted-media";
-        ytFrame.src = `https://www.youtube.com/embed/${ytId}?autoplay=1&loop=1&playlist=${ytId}&controls=0`;
+        ytFrame.src = `https://www.youtube.com/embed/${ytId}?autoplay=1&loop=1&playlist=${ytId}&controls=0&playsinline=1`;
         document.body.appendChild(ytFrame);
       }
-
-      // Gentle built-in chime fallback (plays in offline/sandboxed previews where YouTube is blocked)
-      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      audioCtx.resume().then(() => {
-        if (!isPlaying) {
-          isPlaying = true;
-          playChimeNote();
-        }
-      });
 
       introScreen.classList.add("opening");
       spawnHearts(window.innerWidth / 2, window.innerHeight / 2 - 20, 42);
