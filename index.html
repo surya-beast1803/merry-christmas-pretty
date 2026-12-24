@@ -1495,16 +1495,16 @@
       thumbPad.classList.remove("scanning");
 
       if (scanAttempt === 0) {
-        // First attempt: prank FAIL 1%!
+        // First attempt: prank 13%!
         scanAttempt = 1;
         detectorBar.style.transition = "width 0.35s ease";
-        detectorBar.style.width = "4%";
+        detectorBar.style.width = "13%";
         detectorBar.style.background = "#3b2820";
-        detectorPercent.innerHTML = `<span class="text-[#c0394d]">1%</span>`;
-        detectorStatus.textContent = "Scan Failed! Wait a second...";
+        detectorPercent.innerHTML = `<span class="text-[#c0394d]">13%</span>`;
+        detectorStatus.textContent = "Wait a second...";
         detectorResultBox.classList.remove("hidden");
         detectorResultBox.style.background = "#fbe6e4";
-        detectorResultTitle.innerHTML = "FAIL! Only 1%?! &#128561;";
+        detectorResultTitle.innerHTML = "Only 13%?! &#128561;";
         detectorResultText.innerHTML = "Kidding! &#128514; Let’s do the real test — hold your thumb again!";
         detectorRetryBtn.innerHTML = "Reset &amp; hold again &#10084;";
         detectorRetryBtn.classList.remove("hidden");
