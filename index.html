@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, Pretty — From Harish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --paper: #fff8ee;
+      --paper-dark: #f7ebd9;
+      --blush: #fbe6e4;
+      --ink: #3b2820;
+      --ink-soft: #63493e;
+      --berry: #c0394d;
+      --berry-light: #e05a6d;
+      --pine: #2f5d46;
+      --pine-light: #4a7c5f;
+      --gold: #d99b26;
+      --gold-soft: #f6e0a5;
+      --cream-card: #fffdf9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 18px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(rgba(110, 82, 70, 0.13) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(251, 230, 228, 0.25) 0%, rgba(255, 248, 238, 0.1) 40%, rgba(246, 224, 165, 0.16) 100%);
+      background-size: 24px 24px, 100% 100%;
+      color: var(--ink);
+      font-family: "Patrick Hand", "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", cursive, serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    .serif-body {
+      font-family: Georgia, "Times New Roman", "Palatino Linotype", serif;
+    }
+
+    .hand-border {
+      border: 2.5px solid var(--ink);
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      box-shadow: 4px 4px 0px rgba(59, 40, 32, 0.14);
+    }
+
+    .hand-border-alt {
+      border: 2.5px solid var(--ink);
+      border-radius: 18px 235px 16px 245px / 235px 18px 245px 16px;
+      box-shadow: 4px 4px 0px rgba(59, 40, 32, 0.13);
+    }
+
+    .hand-border-soft {
+      border: 2px dashed rgba(59, 40, 32, 0.45);
+      border-radius: 16px 24px 18px 22px / 22px 16px 24px 18px;
+    }
+
+    .tape {
+      position: absolute;
+      width: 74px;
+      height: 22px;
+      background: rgba(246, 224, 165, 0.72);
+      border: 1px solid rgba(59, 40, 32, 0.18);
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-3deg);
+      z-index: 3;
+      backdrop-filter: blur(1px);
+    }
+
+    .tape-right {
+      transform: translateX(-50%) rotate(3.5deg);
+      background: rgba(251, 210, 214, 0.75);
+    }
+
+    /* ===========================
+       INTRO GIFT BOX SCREEN
+    =========================== */
+    #intro-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(rgba(110, 82, 70, 0.14) 1px, transparent 1px),
+        radial-gradient(circle at 50% 42%, rgba(251, 230, 228, 0.65), transparent 62%);
+      background-size: 24px 24px, 100% 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+
+    #intro-screen.hide {
+      opacity: 0;
+      transform: scale(1.05);
+      pointer-events: none;
+    }
+
+    @keyframes giftWiggle {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      20% { transform: rotate(-3.5deg) scale(1.02); }
+      40% { transform: rotate(3.5deg) scale(1.03); }
+      60% { transform: rotate(-2deg) scale(1.01); }
+      80% { transform: rotate(2deg) scale(1.01); }
+    }
+
+    .hero-gift-btn {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      animation: giftWiggle 2.8s ease-in-out infinite;
+      transition: transform 0.25s ease;
+      padding: 8px;
+    }
+
+    .hero-gift-btn:hover {
+      animation: none;
+      transform: scale(1.07) rotate(-1deg);
+    }
+
+    .hero-gift-lid {
+      transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
+      transform-origin: center center;
+    }
+
+    #intro-screen.opening .hero-gift-lid {
+      transform: translateY(-90px) rotate(-22deg);
+      opacity: 0;
+    }
+
+    /* Main site fade in */
+    #main-site {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    #main-site.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Twinkling fairy lights */
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.48; transform: scale(0.92); }
+    }
+    .bulb-1 { animation: twinkle 2.2s ease-in-out infinite; }
+    .bulb-2 { animation: twinkle 2.7s ease-in-out 0.6s infinite; }
+    .bulb-3 { animation: twinkle 1.9s ease-in-out 1.1s infinite; }
+    .bulb-4 { animation: twinkle 2.5s ease-in-out 0.3s infinite; }
+
+    /* Envelope interaction */
+    .envelope-wrap {
+      perspective: 1000px;
+    }
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.7s cubic-bezier(0.34, 1.36, 0.64, 1);
+    }
+    .envelope-wrap.open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 0;
+    }
+    .letter-paper {
+      transition: all 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(-16px) scale(0.97);
+    }
+    .envelope-wrap.open .letter-paper {
+      max-height: 2000px;
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-6px) rotate(1deg); }
+    }
+    .float-slow {
+      animation: floatSlow 4.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseSeal {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.07); }
+    }
+    .wax-seal {
+      animation: pulseSeal 2.3s ease-in-out infinite;
+    }
+    .envelope-wrap.open .wax-seal {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, -50%) scale(0.5);
+    }
+
+    /* Polaroid tilts */
+    .polaroid {
+      background: #fffdf9;
+      padding: 14px 14px 22px 14px;
+      border: 2.5px solid var(--ink);
+      border-radius: 6px 10px 8px 6px / 8px 6px 10px 8px;
+      box-shadow: 5px 6px 0px rgba(59, 40, 32, 0.14);
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .polaroid:hover {
+      transform: rotate(0deg) scale(1.015) !important;
+      box-shadow: 7px 9px 0px rgba(59, 40, 32, 0.18);
+    }
+
+    /* Gift box flip / unwrap */
+    .gift-card {
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .gift-card:hover {
+      transform: translateY(-4px) rotate(-1deg);
+    }
+    .gift-card:active {
+      transform: scale(0.96);
+    }
+    .gift-card.opened {
+      background: var(--cream-card);
+      transform: rotate(0.6deg);
+    }
+    .gift-card .gift-revealed {
+      display: none;
+    }
+    .gift-card.opened .gift-front {
+      display: none;
+    }
+    .gift-card.opened .gift-revealed {
+      display: flex;
+      animation: popIn 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.75) rotate(-4deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+
+    /* Button doodle press */
+    .doodle-btn {
+      border: 2.5px solid var(--ink);
+      border-radius: 24px 10px 22px 12px / 12px 22px 10px 24px;
+      box-shadow: 3px 4px 0px var(--ink);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .doodle-btn:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 5px 0px var(--ink);
+    }
+    .doodle-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px var(--ink);
+    }
+
+    /* Snow & confetti canvas */
+    #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 70;
+    }
+
+    /* Spinning mini vinyl */
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spinning {
+      animation: spin 4s linear infinite;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 2.75rem auto;
+      max-width: 380px;
+    }
+    .section-divider::before,
+    .section-divider::after {
+      content: "";
+      flex: 1;
+      border-top: 2px dashed rgba(59, 40, 32, 0.35);
+    }
+
+    /* Heart Puzzle styles */
+    .heart-slot {
+      cursor: pointer;
+      transition: opacity 0.25s ease, filter 0.25s ease;
+    }
+    .heart-slot:hover .slot-bg {
+      fill: rgba(251, 230, 228, 0.9);
+    }
+    .heart-slot.placed {
+      cursor: default;
+    }
+    .heart-piece-btn {
+      background: #fffdf9;
+      border: 2.5px solid var(--ink);
+      border-radius: 16px 22px 18px 20px / 20px 16px 22px 18px;
+      box-shadow: 3px 4px 0px rgba(59, 40, 32, 0.14);
+      padding: 8px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, opacity 0.3s ease;
+    }
+    .heart-piece-btn:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 4px 6px 0px rgba(59, 40, 32, 0.2);
+    }
+    .heart-piece-btn.selected {
+      border-color: var(--gold);
+      background: #fdf2d0;
+      transform: translateY(-6px) scale(1.06);
+      box-shadow: 0 0 0 3px rgba(217, 155, 38, 0.35), 4px 6px 0px rgba(59, 40, 32, 0.18);
+    }
+    .heart-piece-btn.used {
+      opacity: 0.28;
+      pointer-events: none;
+      transform: scale(0.92);
+      box-shadow: none;
+    }
+    @keyframes shakeNo {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .shake-board {
+      animation: shakeNo 0.38s ease;
+    }
+    @keyframes heartBeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.07); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.05); }
+      70% { transform: scale(1); }
+    }
+    .heart-healed {
+      animation: heartBeat 1.5s ease-in-out infinite;
+      transform-origin: center center;
+    }
+    .crack-line {
+      transition: opacity 0.65s ease;
+    }
+    .heart-complete .crack-line {
+      opacity: 0;
+    }
+
+    /* Love Detector Scanner styles */
+    .scanner-pad {
+      position: relative;
+      width: 148px;
+      height: 168px;
+      border-radius: 74px;
+      border: 3px solid var(--ink);
+      background: #fff8ee;
+      box-shadow: inset 0 0 18px rgba(192, 57, 77, 0.12), 4px 5px 0px rgba(59, 40, 32, 0.14);
+      overflow: hidden;
+      cursor: pointer;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+    }
+    .scanner-pad:hover {
+      transform: scale(1.03);
+    }
+    .scanner-pad.scanning {
+      background: #fbe6e4;
+      box-shadow: 0 0 0 6px rgba(192, 57, 77, 0.2), 0 0 24px rgba(192, 57, 77, 0.28);
+      animation: scannerPulse 1.1s ease-in-out infinite;
+    }
+    .scanner-beam {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, transparent, #c0394d, #d99b26, #c0394d, transparent);
+      box-shadow: 0 0 12px rgba(192, 57, 77, 0.85);
+      opacity: 0;
+      top: 0;
+      pointer-events: none;
+    }
+    .scanner-pad.scanning .scanner-beam {
+      opacity: 1;
+      animation: scanSweep 1.15s ease-in-out infinite alternate;
+    }
+    @keyframes scanSweep {
+      0% { top: 8%; }
+      100% { top: 88%; }
+    }
+    @keyframes scannerPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+  </style>
+</head>
+<body class="locked">
+  <canvas id="fx-canvas"></canvas>
+
+  <!-- ===========================
+       FIRST PAGE: GIFT BOX TO OPEN
+  ============================ -->
+  <div id="intro-screen" role="dialog" aria-label="Open your Christmas gift">
+    <h1 class="text-3xl sm:text-5xl font-bold text-[#3b2820] leading-tight mb-6">
+      For <span class="text-[#c0394d]">Pretty</span> &#10084;
+    </h1>
+
+    <!-- Big Interactive Doodle Gift Box -->
+    <button id="open-gift-btn" type="button" class="hero-gift-btn focus:outline-none" aria-label="Tap to open your gift">
+      <svg width="210" height="205" viewBox="0 0 210 205" fill="none" aria-hidden="true">
+        <!-- Soft shadow under box -->
+        <ellipse cx="105" cy="188" rx="68" ry="10" fill="rgba(59, 40, 32, 0.14)"/>
+
+        <!-- Sparkles around -->
+        <path d="M24 58 L27 66 L35 69 L27 72 L24 80 L21 72 L13 69 L21 66 Z" fill="#d99b26"/>
+        <path d="M186 44 L189 51 L196 54 L189 57 L186 64 L183 57 L176 54 L183 51 Z" fill="#c0394d"/>
+        <path d="M178 134 L180 139 L185 141 L180 143 L178 148 L176 143 L171 141 L176 139 Z" fill="#4a7c5f"/>
+        <path d="M32 132 L34 137 L39 139 L34 141 L32 146 L30 141 L25 139 L30 137 Z" fill="#e05a6d"/>
+
+        <!-- Box body -->
+        <rect x="42" y="92" width="126" height="92" rx="10" fill="#fbe6e4" stroke="#3b2820" stroke-width="4"/>
+        <!-- Decorative stripes on body -->
+        <path d="M56 108 V170" stroke="#e05a6d" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.5"/>
+        <path d="M154 108 V170" stroke="#e05a6d" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.5"/>
+        <!-- Vertical ribbon on body -->
+        <rect x="92" y="92" width="26" height="92" fill="#c0394d" stroke="#3b2820" stroke-width="3.5"/>
+
+        <!-- Lid group (pops off when opened!) -->
+        <g class="hero-gift-lid">
+          <!-- Bow loops -->
+          <path d="M105 64 C78 24 44 40 72 68 Z" fill="#d99b26" stroke="#3b2820" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M105 64 C132 24 166 40 138 68 Z" fill="#d99b26" stroke="#3b2820" stroke-width="4" stroke-linejoin="round"/>
+          <!-- Inner bow lines -->
+          <path d="M77 50 C85 52 93 58 98 63" stroke="#3b2820" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M133 50 C125 52 117 58 112 63" stroke="#3b2820" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Lid -->
+          <rect x="31" y="64" width="148" height="32" rx="9" fill="#f3d2cf" stroke="#3b2820" stroke-width="4"/>
+          <!-- Ribbon on lid -->
+          <rect x="92" y="64" width="26" height="32" fill="#c0394d" stroke="#3b2820" stroke-width="3.5"/>
+          <!-- Bow center knot -->
+          <circle cx="105" cy="64" r="11" fill="#f3c14b" stroke="#3b2820" stroke-width="3.5"/>
+        </g>
+
+        <!-- Cute heart tag hanging on box -->
+        <g transform="rotate(8 145 110)">
+          <line x1="120" y1="95" x2="142" y2="112" stroke="#3b2820" stroke-width="2.5"/>
+          <rect x="132" y="110" width="46" height="28" rx="6" fill="#fffdf9" stroke="#3b2820" stroke-width="2.5"/>
+          <text x="155" y="129" text-anchor="middle" font-size="13" font-weight="bold" fill="#c0394d">Open!</text>
+        </g>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ===========================
+       MAIN WEBSITE CONTENT
+  ============================ -->
+  <div id="main-site">
+    <!-- Fairy Lights Garland -->
+    <div class="w-full overflow-hidden pt-1 pb-2 relative z-10">
+      <svg viewBox="0 0 800 58" class="w-full h-12 sm:h-14 max-w-4xl mx-auto block" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <path d="M-10,12 Q100,48 200,16 T400,20 T600,16 T810,14" fill="none" stroke="#3b2820" stroke-width="2.2" stroke-linecap="round" />
+        <g class="bulb-1" style="transform-origin: 65px 31px">
+          <line x1="65" y1="25" x2="65" y2="31" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="65" cy="38" rx="6" ry="8.5" fill="#e05a6d" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-2" style="transform-origin: 145px 31px">
+          <line x1="145" y1="25" x2="145" y2="31" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="145" cy="38" rx="6" ry="8.5" fill="#f3c14b" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-3" style="transform-origin: 235px 25px">
+          <line x1="235" y1="18" x2="235" y2="25" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="235" cy="33" rx="6" ry="8.5" fill="#4a7c5f" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-4" style="transform-origin: 325px 33px">
+          <line x1="325" y1="26" x2="325" y2="33" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="325" cy="40" rx="6" ry="8.5" fill="#e05a6d" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-1" style="transform-origin: 415px 26px">
+          <line x1="415" y1="19" x2="415" y2="26" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="415" cy="34" rx="6" ry="8.5" fill="#f3c14b" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-3" style="transform-origin: 505px 32px">
+          <line x1="505" y1="25" x2="505" y2="32" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="505" cy="40" rx="6" ry="8.5" fill="#4a7c5f" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-2" style="transform-origin: 595px 25px">
+          <line x1="595" y1="18" x2="595" y2="25" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="595" cy="33" rx="6" ry="8.5" fill="#e05a6d" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-4" style="transform-origin: 685px 30px">
+          <line x1="685" y1="22" x2="685" y2="30" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="685" cy="38" rx="6" ry="8.5" fill="#f3c14b" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+        <g class="bulb-1" style="transform-origin: 755px 24px">
+          <line x1="755" y1="16" x2="755" y2="24" stroke="#3b2820" stroke-width="2"/>
+          <ellipse cx="755" cy="32" rx="6" ry="8.5" fill="#4a7c5f" stroke="#3b2820" stroke-width="1.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 pb-20 relative z-10">
+
+      <!-- HERO SECTION -->
+      <header class="text-center pt-4 pb-6 relative">
+        <!-- Doodle badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-5 bg-[#fffdf9] hand-border-soft text-sm sm:text-base text-[#c0394d] font-bold rotate-[-1.5deg]">
+          <span>Christmas 2026</span>
+          <span>&#10084;</span>
+          <span>For Pretty, from Harish</span>
+        </div>
+
+        <!-- Cute hand-drawn Christmas tree SVG -->
+        <div class="flex justify-center mb-3 float-slow">
+          <svg width="118" height="114" viewBox="0 0 110 106" fill="none" aria-hidden="true">
+            <path d="M55 8 L58.5 16.5 L67.5 17 L60.5 22.8 L62.8 31.5 L55 26.5 L47.2 31.5 L49.5 22.8 L42.5 17 L51.5 16.5 Z" fill="#f3c14b" stroke="#3b2820" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M55 26 C46 38 35 48 29 53 C42 56 68 56 81 53 C73 46 62 36 55 26 Z" fill="#4a7c5f" stroke="#3b2820" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M55 42 C41 56 26 67 20 73 C37 77 73 77 90 73 C82 65 66 53 55 42 Z" fill="#2f5d46" stroke="#3b2820" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M55 60 C38 74 21 82 14 88 C36 93 74 93 96 88 C86 80 68 69 55 60 Z" fill="#4a7c5f" stroke="#3b2820" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M47 91 L48 101 L62 101 L63 91 Z" fill="#8b5e3c" stroke="#3b2820" stroke-width="2.2" stroke-linejoin="round"/>
+            <circle cx="46" cy="48" r="3.5" fill="#e05a6d" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="64" cy="52" r="3" fill="#f3c14b" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="38" cy="68" r="3.8" fill="#f3c14b" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="57" cy="66" r="3.5" fill="#fbe6e4" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="71" cy="70" r="3.6" fill="#e05a6d" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="34" cy="83" r="3.5" fill="#e05a6d" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="55" cy="82" r="4" fill="#e05a6d" stroke="#3b2820" stroke-width="1.6"/>
+            <circle cx="75" cy="83" r="3.5" fill="#f3c14b" stroke="#3b2820" stroke-width="1.6"/>
+          </svg>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl font-bold tracking-tight leading-tight text-[#3b2820]">
+          Merry Christmas,<br />
+          <span class="text-[#c0394d] relative inline-block">
+            Pretty
+            <svg viewBox="0 0 180 18" class="w-full h-4 absolute -bottom-1 left-0" aria-hidden="true">
+              <path d="M4,12 Q55,3 110,11 T176,8" fill="none" stroke="#d99b26" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h1>
+
+        <p class="mt-5 text-lg sm:text-xl text-[#63493e] max-w-xl mx-auto leading-relaxed">
+          Every Christmas feels warmer with you. It’s our 4th Christmas together, with many more years to come. I made this gift for you — only for you.
+        </p>
+
+        <!-- Live Time Together Counter -->
+        <div class="mt-9 bg-[#fffdf9] hand-border p-5 sm:p-7 max-w-xl mx-auto relative">
+          <div class="tape"></div>
+          <div class="text-sm sm:text-base uppercase tracking-wider text-[#c0394d] font-bold mb-1">
+            Loving you since February 4, 2023
+          </div>
+          <p class="text-sm text-[#63493e] mb-4">
+            And counting every single heartbeat until we’re married &#10084;
+          </p>
+
+          <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5 text-center">
+            <div class="bg-[#fbe6e4]/70 border-2 border-[#3b2820] rounded-xl py-2.5 px-1">
+              <div id="cnt-years" class="text-2xl sm:text-3xl font-bold text-[#c0394d] tabular-nums">3</div>
+              <div class="text-xs sm:text-sm text-[#63493e]">Years</div>
+            </div>
+            <div class="bg-[#fff8ee] border-2 border-[#3b2820] rounded-xl py-2.5 px-1">
+              <div id="cnt-months" class="text-2xl sm:text-3xl font-bold text-[#2f5d46] tabular-nums">10</div>
+              <div class="text-xs sm:text-sm text-[#63493e]">Months</div>
+            </div>
+            <div class="bg-[#f6e0a5]/55 border-2 border-[#3b2820] rounded-xl py-2.5 px-1">
+              <div id="cnt-days" class="text-2xl sm:text-3xl font-bold text-[#3b2820] tabular-nums">20</div>
+              <div class="text-xs sm:text-sm text-[#63493e]">Days</div>
+            </div>
+            <div class="bg-[#fff8ee] border-2 border-[#3b2820] rounded-xl py-2.5 px-1">
+              <div id="cnt-hours" class="text-2xl sm:text-3xl font-bold text-[#3b2820] tabular-nums">00</div>
+              <div class="text-xs sm:text-sm text-[#63493e]">Hrs</div>
+            </div>
+            <div class="bg-[#fbe6e4]/70 border-2 border-[#3b2820] rounded-xl py-2.5 px-1">
+              <div id="cnt-mins" class="text-2xl sm:text-3xl font-bold text-[#c0394d] tabular-nums">00</div>
+              <div class="text-xs sm:text-sm text-[#63493e]">Mins</div>
+            </div>
+            <div class="bg-[#f6e0a5]/55 border-2 border-[#3b2820] rounded-xl py-2.5 px-1">
+              <div id="cnt-secs" class="text-2xl sm:text-3xl font-bold text-[#2f5d46] tabular-nums">00</div>
+              <div class="text-xs sm:text-sm text-[#63493e]">Secs</div>
+            </div>
+          </div>
+          <div class="mt-4 text-sm sm:text-base text-[#63493e]">
+            That’s <strong id="cnt-total-days" class="text-[#c0394d]">1,419</strong> unforgettable days together.
+          </div>
+        </div>
+      </header>
+
+      <!-- DIVIDER -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="text-[#c0394d] text-xl">&#10084;</span>
+        <span class="text-[#2f5d46] text-lg">&#10052;</span>
+        <span class="text-[#d99b26] text-xl">&#10084;</span>
+      </div>
+
+      <!-- SECTION 1: INTERACTIVE LOVE LETTER -->
+      <section id="love-letter" class="my-8">
+        <div class="text-center mb-6">
+          <span class="inline-block px-3.5 py-1 bg-[#f6e0a5]/70 border-2 border-[#3b2820] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider mb-2">
+            Section 01 &bull; Open Me
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#3b2820]">A Christmas Letter for You</h2>
+          <p class="text-base text-[#63493e] mt-1">Tap the heart wax seal to open what’s inside.</p>
+        </div>
+
+        <div id="envelope-wrap" class="envelope-wrap max-w-xl mx-auto">
+          <div id="envelope-cover" class="relative bg-[#fbe6e4] hand-border p-7 sm:p-9 cursor-pointer select-none overflow-hidden min-h-[205px] flex flex-col items-center justify-center text-center">
+            <svg viewBox="0 0 400 120" preserveAspectRatio="none" class="envelope-flap absolute top-0 left-0 w-full h-28 pointer-events-none" aria-hidden="true">
+              <path d="M0,0 L400,0 L200,98 Z" fill="#f3d2cf" stroke="#3b2820" stroke-width="3"/>
+            </svg>
+
+            <div class="relative z-10 mt-10">
+              <div class="text-sm uppercase tracking-widest text-[#63493e]">To my favorite person</div>
+              <div class="text-3xl font-bold text-[#c0394d] mt-1">Dearest Pretty</div>
+              <div class="text-sm text-[#63493e] mt-1">From: Harish &bull; Christmas 2026</div>
+            </div>
+
+            <button id="wax-seal-btn" type="button" aria-label="Open love letter" class="wax-seal absolute top-1/2 left-1/2 z-20 w-[70px] h-[70px] rounded-full bg-[#c0394d] border-[2.5px] border-[#3b2820] shadow-md flex items-center justify-center text-[#fff8ee] text-3xl cursor-pointer transition-all duration-300 hover:bg-[#a92f41]">
+              &#10084;
+            </button>
+          </div>
+
+          <div id="letter-paper" class="letter-paper mt-5 bg-[#fffdf9] hand-border-alt p-6 sm:p-10 relative">
+            <div class="tape tape-right"></div>
+
+            <div class="flex justify-center mb-3">
+              <svg width="82" height="48" viewBox="0 0 74 44" fill="none" aria-hidden="true">
+                <circle cx="28" cy="25" r="13" stroke="#d99b26" stroke-width="3.2"/>
+                <circle cx="46" cy="25" r="13" stroke="#d99b26" stroke-width="3.2"/>
+                <path d="M46 6 L51 11 L46 15 L41 11 Z" fill="#fff8ee" stroke="#3b2820" stroke-width="1.8"/>
+                <path d="M12 10 L13 13 L16 14 L13 15 L12 18 L11 15 L8 14 L11 13 Z" fill="#c0394d"/>
+                <path d="M63 11 L64 13.5 L66.5 14.5 L64 15.5 L63 18 L62 15.5 L59.5 14.5 L62 13.5 Z" fill="#c0394d"/>
+              </svg>
+            </div>
+
+            <h3 class="text-xl sm:text-2xl font-bold text-[#c0394d] text-center mb-4">
+              My Dearest Pretty,
+            </h3>
+
+            <div class="text-[#3b2820] text-sm sm:text-base leading-relaxed space-y-3.5">
+              <p>
+                Merry Christmas, Chlo. Since <strong>8th grade</strong>, you have turned my ordinary days into my favorite memories. Every happy moment, hurdle, and fight we’ve shared, every quiet moment, every silly conversation — I carry all of them close to my heart.
+              </p>
+              <p>
+                When I picture the future, I see only <em>us</em>. Decorating our own little home every December. Growing older side by side, holding your hands, Chlo.
+              </p>
+              <p>
+                I know I’m being so attached to you — annoying you and disturbing you. I wish not to disturb you, but I love you more than words on a little page could ever hold.
+              </p>
+              <p>
+                Chlo, thank you for being my happiness, my peace, my partner, my soul, my sad (&#128514;), my problem, and the person I want to call my wife one day.
+              </p>
+              <p class="pt-2 font-semibold text-[#c0394d] text-base sm:text-lg">
+                Merry Christmas, and here’s to our forever.<br />
+                Always &amp; completely yours,<br />
+                <span class="text-xl text-[#3b2820]">Harish &#10084;</span>
+              </p>
+            </div>
+
+            <div class="mt-7 flex flex-wrap justify-center gap-3">
+              <button id="confetti-letter-btn" type="button" class="doodle-btn bg-[#fbe6e4] px-5 py-2.5 text-base font-bold text-[#c0394d] cursor-pointer">
+                Send more hearts &#10084;
+              </button>
+              <button id="fold-letter-btn" type="button" class="doodle-btn bg-[#fff8ee] px-5 py-2.5 text-base font-bold text-[#63493e] cursor-pointer">
+                Fold envelope
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIVIDER -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="text-[#d99b26] text-xl">&#10022;</span>
+        <span class="text-[#c0394d] text-lg">&#10084;</span>
+        <span class="text-[#d99b26] text-xl">&#10022;</span>
+      </div>
+
+      <!-- SECTION 2: 8 DOODLE GIFT BOXES (REASONS I LOVE YOU) -->
+      <section id="reasons" class="my-8">
+        <div class="text-center mb-7">
+          <span class="inline-block px-3.5 py-1 bg-[#fbe6e4] border-2 border-[#3b2820] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider text-[#c0394d] mb-2">
+            Section 02 &bull; Unwrap Them
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#3b2820]">Little Things I Love About You</h2>
+          <div class="mt-3 inline-flex items-center gap-2 px-4 py-1.5 bg-[#fffdf9] border-2 border-[#3b2820] rounded-full text-sm font-bold">
+            <span id="gift-progress">0 of 8 gifts unwrapped</span>
+            <span>&#127873;</span>
+          </div>
+        </div>
+
+        <div id="gift-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto"></div>
+      </section>
+
+      <!-- DIVIDER -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="text-[#c0394d] text-xl">&#128148;</span>
+        <span class="text-[#d99b26] text-lg">&#10022;</span>
+        <span class="text-[#c0394d] text-xl">&#10084;</span>
+      </div>
+
+      <!-- SECTION 3: FIX HARISH'S HEART PUZZLE -->
+      <section id="fix-heart" class="my-8">
+        <div class="text-center mb-6">
+          <span class="inline-block px-3.5 py-1 bg-[#f6e0a5]/80 border-2 border-[#3b2820] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider text-[#3b2820] mb-2">
+            Section 03 &bull; One Last Little Mission
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#3b2820]">Fix Harish’s Heart</h2>
+          <p class="text-base sm:text-lg text-[#63493e] mt-2 max-w-lg mx-auto leading-relaxed">
+            Oops… you recently hurt his heart a tiny bit &#129402;<br />
+            Put the <strong>4 broken pieces</strong> back into place to fix his heart!
+          </p>
+          <div class="mt-3 inline-flex items-center gap-2 px-4 py-1.5 bg-[#fffdf9] border-2 border-[#3b2820] rounded-full text-sm font-bold">
+            <span id="puzzle-progress">0 of 4 pieces fixed</span>
+            <span id="puzzle-progress-icon">&#128148;</span>
+          </div>
+        </div>
+
+        <div class="bg-[#fffdf9] hand-border p-5 sm:p-8 max-w-xl mx-auto relative">
+          <div class="tape tape-right"></div>
+
+          <!-- Status / hint message -->
+          <p id="puzzle-status" class="text-center text-sm sm:text-base font-semibold text-[#c0394d] mb-4 min-h-[28px]">
+            Step 1: Tap a broken piece below, then tap its matching spot on the heart!
+          </p>
+
+          <!-- Broken Heart Board SVG -->
+          <div class="flex justify-center mb-6">
+            <svg id="heart-board-svg" viewBox="0 0 240 220" class="w-60 sm:w-64 h-auto select-none" aria-label="Broken heart puzzle board">
+              <defs>
+                <!-- Full heart path -->
+                <path id="full-heart-path" d="M120 202 C54 156 18 112 18 72 C18 38 46 14 78 14 C98 14 112 26 120 42 C128 26 142 14 162 14 C194 14 222 38 222 72 C222 112 186 156 120 202 Z" />
+
+                <!-- 4 jigsaw-like jagged clips -->
+                <clipPath id="clip-tl">
+                  <path d="M0 0 H120 L114 48 L124 68 L116 96 L90 103 L64 95 L38 106 L0 98 Z" />
+                </clipPath>
+                <clipPath id="clip-tr">
+                  <path d="M120 0 H240 V98 L202 106 L176 95 L150 103 L116 96 L124 68 L114 48 Z" />
+                </clipPath>
+                <clipPath id="clip-bl">
+                  <path d="M0 98 L38 106 L64 95 L90 103 L116 96 L124 128 L114 154 L120 220 H0 Z" />
+                </clipPath>
+                <clipPath id="clip-br">
+                  <path d="M116 96 L150 103 L176 95 L202 106 L240 98 V220 H120 L114 154 L124 128 Z" />
+                </clipPath>
+              </defs>
+
+              <!-- Outer soft heart background -->
+              <use href="#full-heart-path" fill="#f7ebd9" stroke="#3b2820" stroke-width="3" stroke-dasharray="7 6" />
+
+              <!-- Slot TL -->
+              <g class="heart-slot" data-slot="tl" clip-path="url(#clip-tl)" role="button" tabindex="0" aria-label="Top left heart slot">
+                <rect class="slot-bg" x="0" y="0" width="130" height="115" fill="rgba(255,248,238,0.55)" />
+                <use id="filled-tl" href="#full-heart-path" fill="#c0394d" style="opacity:0; transition: opacity 0.45s ease;" />
+                <text x="68" y="66" text-anchor="middle" font-size="13" font-weight="bold" fill="#63493e" opacity="0.65" id="hint-tl">?</text>
+                <text x="68" y="68" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff8ee" opacity="0" id="word-tl" style="transition: opacity 0.5s ease;">Warmth</text>
+              </g>
+
+              <!-- Slot TR -->
+              <g class="heart-slot" data-slot="tr" clip-path="url(#clip-tr)" role="button" tabindex="0" aria-label="Top right heart slot">
+                <rect class="slot-bg" x="110" y="0" width="130" height="115" fill="rgba(255,248,238,0.55)" />
+                <use id="filled-tr" href="#full-heart-path" fill="#e05a6d" style="opacity:0; transition: opacity 0.45s ease;" />
+                <text x="172" y="66" text-anchor="middle" font-size="13" font-weight="bold" fill="#63493e" opacity="0.65" id="hint-tr">?</text>
+                <text x="172" y="68" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff8ee" opacity="0" id="word-tr" style="transition: opacity 0.5s ease;">Sorry</text>
+              </g>
+
+              <!-- Slot BL -->
+              <g class="heart-slot" data-slot="bl" clip-path="url(#clip-bl)" role="button" tabindex="0" aria-label="Bottom left heart slot">
+                <rect class="slot-bg" x="0" y="90" width="130" height="130" fill="rgba(255,248,238,0.55)" />
+                <use id="filled-bl" href="#full-heart-path" fill="#e05a6d" style="opacity:0; transition: opacity 0.45s ease;" />
+                <text x="80" y="138" text-anchor="middle" font-size="13" font-weight="bold" fill="#63493e" opacity="0.65" id="hint-bl">?</text>
+                <text x="84" y="140" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff8ee" opacity="0" id="word-bl" style="transition: opacity 0.5s ease;">Hugs</text>
+              </g>
+
+              <!-- Slot BR -->
+              <g class="heart-slot" data-slot="br" clip-path="url(#clip-br)" role="button" tabindex="0" aria-label="Bottom right heart slot">
+                <rect class="slot-bg" x="110" y="90" width="130" height="130" fill="rgba(255,248,238,0.55)" />
+                <use id="filled-br" href="#full-heart-path" fill="#c0394d" style="opacity:0; transition: opacity 0.45s ease;" />
+                <text x="160" y="138" text-anchor="middle" font-size="13" font-weight="bold" fill="#63493e" opacity="0.65" id="hint-br">?</text>
+                <text x="156" y="140" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff8ee" opacity="0" id="word-br" style="transition: opacity 0.5s ease;">Forever</text>
+              </g>
+
+              <!-- Jagged crack lines (fade out when all 4 fixed!) -->
+              <g class="crack-line" stroke="#3b2820" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path d="M120 42 L114 48 L124 68 L116 96 L124 128 L114 154 L120 202" stroke-dasharray="5 5" />
+                <path d="M22 101 L38 106 L64 95 L90 103 L116 96 L150 103 L176 95 L202 106 L218 101" stroke-dasharray="5 5" />
+              </g>
+
+              <!-- Crisp outer heart outline -->
+              <use href="#full-heart-path" fill="none" stroke="#3b2820" stroke-width="3.2" stroke-linejoin="round" pointer-events="none" />
+            </svg>
+          </div>
+
+          <!-- Shuffled Piece Tray -->
+          <div id="puzzle-tray" class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 border-t-2 border-dashed border-[#3b2820]/25">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Celebration banner shown after solving -->
+          <div id="puzzle-complete-box" class="hidden mt-6 p-5 bg-[#fbe6e4] border-2 border-[#3b2820] rounded-2xl text-center">
+            <div class="text-2xl sm:text-3xl font-bold text-[#c0394d] mb-2">
+              Heart fixed (temporarily) &#10084;
+            </div>
+            <p class="text-base text-[#3b2820] leading-relaxed">
+              Even when little hurts happen, my heart always finds its way right back to you.
+            </p>
+            <button id="puzzle-reset-btn" type="button" class="doodle-btn bg-[#fffdf9] px-4 py-2 text-sm font-bold text-[#63493e] mt-4 cursor-pointer">
+              Play again
+            </button>
+          </div>
+        </div>
+
+        <!-- Apology Letter Composer Card -->
+        <div class="bg-[#fffdf9] hand-border-alt p-5 sm:p-8 max-w-xl mx-auto mt-8 relative">
+          <div class="tape"></div>
+          <div class="text-center mb-4">
+            <h3 class="text-2xl sm:text-3xl font-bold text-[#c0394d]">
+              Official “I’m Sorry, Harish” Form &#128514;
+            </h3>
+          </div>
+
+          <textarea
+            id="apology-input"
+            rows="4"
+            class="w-full p-4 rounded-2xl border-2 border-dashed border-[#3b2820]/60 bg-[#fff8ee] text-[#3b2820] text-sm sm:text-base leading-relaxed focus:outline-none focus:border-[#c0394d] resize-y"
+          ></textarea>
+
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-3">
+            <button
+              id="apology-wa-btn"
+              type="button"
+              class="doodle-btn bg-[#2f5d46] text-[#fff8ee] px-5 py-2.5 text-sm sm:text-base font-bold cursor-pointer hover:bg-[#254b38]"
+            >
+              Send on WhatsApp &#10084;
+            </button>
+            <button
+              id="apology-copy-btn"
+              type="button"
+              class="doodle-btn bg-[#fbe6e4] text-[#c0394d] px-5 py-2.5 text-sm sm:text-base font-bold cursor-pointer hover:bg-[#f6d6d2]"
+            >
+              Copy Letter
+            </button>
+          </div>
+
+          <p id="apology-feedback" class="text-center text-sm font-semibold text-[#2f5d46] mt-3 min-h-[22px]"></p>
+        </div>
+      </section>
+
+      <!-- DIVIDER -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="text-[#c0394d] text-xl">&#128147;</span>
+        <span class="text-[#d99b26] text-lg">&#10022;</span>
+        <span class="text-[#c0394d] text-xl">&#128147;</span>
+      </div>
+
+      <!-- SECTION 4: LOVE DETECTOR -->
+      <section id="love-detector" class="my-8">
+        <div class="text-center mb-6">
+          <span class="inline-block px-3.5 py-1 bg-[#fbe6e4] border-2 border-[#3b2820] rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider text-[#c0394d] mb-2">
+            Section 04 &bull; Top Secret Scan
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#3b2820]">Love Detector</h2>
+          <p id="detector-prompt" class="text-base sm:text-lg text-[#63493e] mt-1 max-w-md mx-auto">
+            Press &amp; hold your thumb on the scanner to check how much you love Harish!
+          </p>
+        </div>
+
+        <div id="detector-card" class="bg-[#fffdf9] hand-border p-6 sm:p-9 max-w-xl mx-auto relative text-center">
+          <div class="tape"></div>
+
+          <!-- Fingerprint Scanner Pad -->
+          <div class="flex flex-col items-center justify-center">
+            <button id="thumb-pad" type="button" class="scanner-pad flex items-center justify-center focus:outline-none" aria-label="Press and hold thumb scanner">
+              <div class="scanner-beam"></div>
+              <!-- Cute hand-drawn fingerprint SVG -->
+              <svg width="92" height="114" viewBox="0 0 92 114" fill="none" aria-hidden="true">
+                <path d="M46 14 C24 14 12 31 12 56 C12 75 18 90 24 100" stroke="#c0394d" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+                <path d="M46 14 C68 14 80 31 80 56 C80 73 75 86 70 96" stroke="#c0394d" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+                <path d="M46 25 C31 25 22 38 22 57 C22 72 27 86 35 99" stroke="#3b2820" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+                <path d="M46 25 C61 25 70 38 70 57 C70 70 66 82 60 94" stroke="#3b2820" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+                <path d="M46 37 C37 37 32 45 32 58 C32 71 37 83 45 96" stroke="#c0394d" stroke-width="3" stroke-linecap="round"/>
+                <path d="M46 37 C55 37 60 45 60 58 C60 69 57 79 52 88" stroke="#c0394d" stroke-width="3" stroke-linecap="round"/>
+                <path d="M46 49 C42 49 41 53 41 59 C41 68 44 76 48 83" stroke="#3b2820" stroke-width="3" stroke-linecap="round"/>
+                <path d="M46 49 C50 49 51 53 51 60 C51 64 50 69 49 73" stroke="#3b2820" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <span id="detector-status" class="mt-4 text-base sm:text-lg font-bold text-[#c0394d] min-h-[28px]">
+              Press &amp; hold your thumb here &#128070;
+            </span>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="mt-5 max-w-xs mx-auto">
+            <div class="h-5 w-full bg-[#f7ebd9] border-2 border-[#3b2820] rounded-full overflow-hidden">
+              <div id="detector-bar" class="h-full bg-[#c0394d] transition-all duration-700 rounded-full" style="width: 0%;"></div>
+            </div>
+            <div id="detector-percent" class="text-3xl sm:text-4xl font-bold text-[#3b2820] mt-3 tabular-nums min-h-[42px]"></div>
+          </div>
+
+          <!-- Result Message Area -->
+          <div id="detector-result-box" class="hidden mt-4 p-4 sm:p-5 rounded-2xl border-2 border-[#3b2820] bg-[#fbe6e4]">
+            <div id="detector-result-title" class="text-xl sm:text-2xl font-bold text-[#c0394d] mb-1"></div>
+            <p id="detector-result-text" class="text-sm sm:text-base text-[#3b2820] leading-relaxed"></p>
+            <button id="detector-retry-btn" type="button" class="hidden doodle-btn bg-[#2f5d46] text-[#fff8ee] px-5 py-2.5 text-sm sm:text-base font-bold mt-4 cursor-pointer hover:bg-[#254b38]">
+              Do the real test &#10084;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLOSING CARD -->
+      <footer class="mt-16 mb-8 text-center">
+        <div class="bg-[#fffdf9] hand-border p-7 sm:p-10 max-w-xl mx-auto relative">
+          <div class="tape"></div>
+
+          <div class="flex justify-center gap-2.5 text-[#c0394d] text-2xl mb-2">
+            <span>&#10084;</span>
+            <span class="text-[#d99b26]">&#10052;</span>
+            <span>&#10084;</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#3b2820]">
+            You’re my favorite gift,<br /><span class="text-[#c0394d]">Pretty.</span>
+          </h2>
+          <p class="text-base sm:text-lg text-[#63493e] mt-3 leading-relaxed">
+            May every Christmas from now until forever be spent side by side — laughing, loving, and building our life together.
+          </p>
+
+          <div class="mt-7">
+            <button id="hug-btn" type="button" class="doodle-btn bg-[#c0394d] text-[#fff8ee] px-7 py-3.5 text-lg font-bold cursor-pointer hover:bg-[#a92f41]">
+              Send Harish a Christmas Hug &#10084;
+            </button>
+            <p id="hug-msg" class="text-base text-[#2f5d46] font-semibold mt-4 min-h-[26px]"></p>
+          </div>
+
+          <div class="mt-5 pt-4 border-t-2 border-dashed border-[#3b2820]/20 text-sm text-[#63493e]">
+            Handmade with all my love &bull; Harish &amp; Pretty &bull; Est. Feb 4, 2023
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // ==============================
+    // 1. LIVE COUNTER SINCE FEB 4, 2023
+    // ==============================
+    const startDate = new Date("2023-02-04T00:00:00");
+
+    function updateCounter() {
+      const now = new Date();
+      let years = now.getFullYear() - startDate.getFullYear();
+      let months = now.getMonth() - startDate.getMonth();
+      let days = now.getDate() - startDate.getDate();
+
+      if (days < 0) {
+        months -= 1;
+        const prevMonth = new Date(now.getFullYear(), now.getMonth(), 0);
+        days += prevMonth.getDate();
+      }
+      if (months < 0) {
+        years -= 1;
+        months += 12;
+      }
+
+      const diffMs = Math.max(0, now - startDate);
+      const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diffMs / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diffMs / (1000 * 60)) % 60);
+      const secs = Math.floor((diffMs / 1000) % 60);
+
+      document.getElementById("cnt-years").textContent = years;
+      document.getElementById("cnt-months").textContent = months;
+      document.getElementById("cnt-days").textContent = days;
+      document.getElementById("cnt-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cnt-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cnt-secs").textContent = String(secs).padStart(2, "0");
+      document.getElementById("cnt-total-days").textContent = totalDays.toLocaleString();
+    }
+    updateCounter();
+    setInterval(updateCounter, 1000);
+
+    // ==============================
+    // 2. REAL 6-POINTED SNOWFLAKES & HEART CONFETTI
+    // ==============================
+    const canvas = document.getElementById("fx-canvas");
+    const ctx = canvas.getContext("2d");
+    let snowEnabled = true;
+    let snowflakes = [];
+    let confetti = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    for (let i = 0; i < 38; i++) {
+      snowflakes.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        size: Math.random() * 6 + 6, // 6px to 12px radius
+        speed: Math.random() * 0.75 + 0.35,
+        drift: Math.random() * 0.55 - 0.275,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.018,
+        alpha: Math.random() * 0.45 + 0.45
+      });
+    }
+
+    function drawSnowflake(f) {
+      ctx.save();
+      ctx.translate(f.x, f.y);
+      ctx.rotate(f.rot);
+      ctx.globalAlpha = f.alpha;
+
+      // Soft white stroke + tiny crisp border so it stands out on warm cream paper
+      for (let pass = 0; pass < 2; pass++) {
+        ctx.strokeStyle = pass === 0 ? "rgba(59, 40, 32, 0.22)" : "#ffffff";
+        ctx.lineWidth = pass === 0 ? 2.6 : 1.5;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        for (let i = 0; i < 6; i++) {
+          const angle = (i * Math.PI) / 3;
+          const cos = Math.cos(angle);
+          const sin = Math.sin(angle);
+          // Main arm
+          ctx.moveTo(0, 0);
+          ctx.lineTo(cos * f.size, sin * f.size);
+
+          // Tiny side branches
+          const bx = cos * f.size * 0.6;
+          const by = sin * f.size * 0.6;
+          const branchLen = f.size * 0.32;
+          const a1 = angle + Math.PI / 5;
+          const a2 = angle - Math.PI / 5;
+          ctx.moveTo(bx, by);
+          ctx.lineTo(bx + Math.cos(a1) * branchLen, by + Math.sin(a1) * branchLen);
+          ctx.moveTo(bx, by);
+          ctx.lineTo(bx + Math.cos(a2) * branchLen, by + Math.sin(a2) * branchLen);
+        }
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function spawnHearts(x, y, count = 24) {
+      const colors = ["#c0394d", "#e05a6d", "#d99b26", "#2f5d46", "#f3c14b"];
+      for (let i = 0; i < count; i++) {
+        confetti.push({
+          x,
+          y,
+          vx: (Math.random() - 0.5) * 10,
+          vy: (Math.random() - 0.9) * 9 - 2,
+          size: Math.random() * 11 + 11,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          life: 1,
+          rot: Math.random() * 360,
+          vrot: (Math.random() - 0.5) * 8,
+          isHeart: Math.random() > 0.25
+        });
+      }
+    }
+
+    function drawHeart(x, y, size, color, alpha, rot) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate((rot * Math.PI) / 180);
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      const s = size / 2;
+      ctx.moveTo(0, s * 0.35);
+      ctx.bezierCurveTo(-s, -s * 0.5, -s * 1.15, s * 0.65, 0, s * 1.25);
+      ctx.bezierCurveTo(s * 1.15, s * 0.65, s, -s * 0.5, 0, s * 0.35);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      if (snowEnabled) {
+        snowflakes.forEach((f) => {
+          f.y += f.speed;
+          f.x += f.drift + Math.sin(f.y * 0.015) * 0.25;
+          f.rot += f.vrot;
+          if (f.y > canvas.height + 20) {
+            f.y = -20;
+            f.x = Math.random() * canvas.width;
+          }
+          if (f.x > canvas.width + 20) f.x = -20;
+          if (f.x < -20) f.x = canvas.width + 20;
+          drawSnowflake(f);
+        });
+      }
+
+      confetti = confetti.filter((c) => c.life > 0.02);
+      confetti.forEach((c) => {
+        c.x += c.vx;
+        c.y += c.vy;
+        c.vy += 0.19;
+        c.rot += c.vrot;
+        c.life -= 0.012;
+        if (c.isHeart) {
+          drawHeart(c.x, c.y, c.size, c.color, Math.max(0, c.life), c.rot);
+        } else {
+          ctx.save();
+          ctx.translate(c.x, c.y);
+          ctx.rotate((c.rot * Math.PI) / 180);
+          ctx.globalAlpha = Math.max(0, c.life);
+          ctx.fillStyle = c.color;
+          ctx.fillRect(-c.size / 3, -c.size / 5, c.size / 1.5, c.size / 2.5);
+          ctx.restore();
+        }
+      });
+
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    // ==============================
+    // 3. MUSIC (AUTOPLAY + GIFT OPEN START)
+    // ==============================
+    let audioCtx = null;
+    let chimeTimer = null;
+    let isPlaying = false;
+    const melody = [
+      392, 523.25, 659.25, 587.33, 523.25, 493.88, 392,
+      440, 523.25, 659.25, 783.99, 659.25, 587.33, 523.25
+    ];
+    let noteIdx = 0;
+
+    function playChimeNote() {
+      if (!isPlaying || !audioCtx) return;
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(melody[noteIdx % melody.length], now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.06, now + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.9);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.95);
+      noteIdx++;
+      chimeTimer = setTimeout(playChimeNote, 580);
+    }
+
+    function startMusic() {
+      if (isPlaying) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+        if (audioCtx.state === "running") {
+          isPlaying = true;
+          playChimeNote();
+        }
+      } catch (err) {
+        // Browser blocked autoplay before user gesture; will start when gift is tapped.
+      }
+    }
+
+    // Attempt autoplay immediately if the browser allows it
+    window.addEventListener("load", () => {
+      startMusic();
+    });
+
+    // ==============================
+    // 4. FIRST PAGE GIFT BOX UNWRAP
+    // ==============================
+    const introScreen = document.getElementById("intro-screen");
+    const mainSite = document.getElementById("main-site");
+    let openedIntro = false;
+
+    function openIntroGift() {
+      if (openedIntro) return;
+      openedIntro = true;
+
+      // Start cozy YouTube Christmas music (autoplay works on user tap in real browsers/live link)
+      const ytId = "vQi3o5v2Izg";
+      let ytFrame = document.getElementById("yt-music-frame");
+      if (!ytFrame) {
+        ytFrame = document.createElement("iframe");
+        ytFrame.id = "yt-music-frame";
+        ytFrame.width = "1";
+        ytFrame.height = "1";
+        ytFrame.style.cssText = "position:fixed;bottom:0;right:0;opacity:0;pointer-events:none;border:0;";
+        ytFrame.allow = "autoplay; encrypted-media";
+        ytFrame.src = `https://www.youtube.com/embed/${ytId}?autoplay=1&loop=1&playlist=${ytId}&controls=0`;
+        document.body.appendChild(ytFrame);
+      }
+
+      // Gentle built-in chime fallback (plays in offline/sandboxed previews where YouTube is blocked)
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      audioCtx.resume().then(() => {
+        if (!isPlaying) {
+          isPlaying = true;
+          playChimeNote();
+        }
+      });
+
+      introScreen.classList.add("opening");
+      spawnHearts(window.innerWidth / 2, window.innerHeight / 2 - 20, 42);
+
+      setTimeout(() => {
+        introScreen.classList.add("hide");
+        document.body.classList.remove("locked");
+        mainSite.classList.add("visible");
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }, 520);
+    }
+
+    document.getElementById("open-gift-btn").addEventListener("click", openIntroGift);
+
+    // ==============================
+    // 5. LOVE LETTER ENVELOPE
+    // ==============================
+    const envelopeWrap = document.getElementById("envelope-wrap");
+    const envelopeCover = document.getElementById("envelope-cover");
+    const waxSealBtn = document.getElementById("wax-seal-btn");
+    const foldLetterBtn = document.getElementById("fold-letter-btn");
+    const confettiLetterBtn = document.getElementById("confetti-letter-btn");
+
+    function openEnvelope() {
+      if (!envelopeWrap.classList.contains("open")) {
+        envelopeWrap.classList.add("open");
+        const rect = envelopeCover.getBoundingClientRect();
+        spawnHearts(rect.left + rect.width / 2, rect.top + rect.height / 2, 28);
+      }
+    }
+
+    envelopeCover.addEventListener("click", openEnvelope);
+    waxSealBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openEnvelope();
+    });
+
+    foldLetterBtn.addEventListener("click", () => {
+      envelopeWrap.classList.remove("open");
+      envelopeCover.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
+    confettiLetterBtn.addEventListener("click", (e) => {
+      const rect = e.target.getBoundingClientRect();
+      spawnHearts(rect.left + rect.width / 2, rect.top, 26);
+    });
+
+    // ==============================
+    // 6. FIX HARISH'S HEART PUZZLE
+    // ==============================
+    const puzzlePieces = [
+      { id: "br", label: "Forever", color: "#c0394d", viewBox: "106 88 122 122", clip: "clip-br", textX: 158, textY: 142, line: "A piece of Forever snapped right back in!" },
+      { id: "tl", label: "Warmth", color: "#c0394d", viewBox: "12 10 118 106", clip: "clip-tl", textX: 68, textY: 68, line: "His warmth is coming back…" },
+      { id: "bl", label: "Hugs", color: "#e05a6d", viewBox: "12 88 118 122", clip: "clip-bl", textX: 82, textY: 142, line: "Extra hugs help heal everything!" },
+      { id: "tr", label: "Sorry", color: "#e05a6d", viewBox: "108 10 120 106", clip: "clip-tr", textX: 172, textY: 68, line: "A tiny sorry goes a very long way." }
+    ];
+
+    const trayEl = document.getElementById("puzzle-tray");
+    const boardSvg = document.getElementById("heart-board-svg");
+    const puzzleStatus = document.getElementById("puzzle-status");
+    const puzzleProgress = document.getElementById("puzzle-progress");
+    const puzzleProgressIcon = document.getElementById("puzzle-progress-icon");
+    const puzzleCompleteBox = document.getElementById("puzzle-complete-box");
+    let selectedPieceId = null;
+    const placedPieces = new Set();
+
+    function buildPuzzleTray() {
+      trayEl.innerHTML = "";
+      puzzlePieces.forEach((p) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "heart-piece-btn flex flex-col items-center justify-center";
+        btn.dataset.piece = p.id;
+        btn.setAttribute("aria-label", `Pick up heart piece: ${p.label}`);
+        btn.innerHTML = `
+          <svg viewBox="${p.viewBox}" class="w-16 h-16 sm:w-20 sm:h-20 block" aria-hidden="true">
+            <use href="#full-heart-path" clip-path="url(#${p.clip})" fill="${p.color}" stroke="#3b2820" stroke-width="4" />
+            <text x="${p.textX}" y="${p.textY}" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff8ee">${p.label}</text>
+          </svg>
+          <span class="text-xs font-bold text-[#63493e] mt-1">${p.label}</span>
+        `;
+        btn.addEventListener("click", () => {
+          if (placedPieces.has(p.id)) return;
+          selectedPieceId = p.id;
+          document.querySelectorAll(".heart-piece-btn").forEach((b) => b.classList.remove("selected"));
+          btn.classList.add("selected");
+          puzzleStatus.textContent = `Now tap where "${p.label}" belongs on his heart!`;
+        });
+        trayEl.appendChild(btn);
+      });
+    }
+
+    function handleSlotTap(slotEl) {
+      const slotId = slotEl.dataset.slot;
+      if (placedPieces.has(slotId)) return;
+
+      if (!selectedPieceId) {
+        puzzleStatus.textContent = "Pick a broken piece from the tray below first!";
+        boardSvg.classList.remove("shake-board");
+        void boardSvg.offsetWidth;
+        boardSvg.classList.add("shake-board");
+        return;
+      }
+
+      if (selectedPieceId === slotId) {
+        placedPieces.add(slotId);
+        slotEl.classList.add("placed");
+        document.getElementById(`filled-${slotId}`).style.opacity = "1";
+        document.getElementById(`hint-${slotId}`).style.opacity = "0";
+        document.getElementById(`word-${slotId}`).style.opacity = "1";
+
+        const btn = document.querySelector(`.heart-piece-btn[data-piece="${slotId}"]`);
+        if (btn) {
+          btn.classList.remove("selected");
+          btn.classList.add("used");
+        }
+
+        const pieceData = puzzlePieces.find((p) => p.id === slotId);
+        selectedPieceId = null;
+
+        const rect = boardSvg.getBoundingClientRect();
+        spawnHearts(rect.left + rect.width / 2, rect.top + rect.height / 2, 16);
+
+        puzzleProgress.textContent = `${placedPieces.size} of 4 pieces fixed`;
+
+        if (placedPieces.size === 4) {
+          puzzleProgressIcon.innerHTML = "&#10084;";
+          puzzleProgress.textContent = "4 of 4 pieces fixed — All healed!";
+          puzzleStatus.textContent = "You fixed Harish’s heart!";
+          boardSvg.classList.add("heart-complete", "heart-healed");
+          puzzleCompleteBox.classList.remove("hidden");
+          spawnHearts(rect.left + rect.width / 2, rect.top + rect.height / 2, 46);
+        } else {
+          puzzleStatus.textContent = pieceData.line;
+        }
+      } else {
+        puzzleStatus.textContent = "Almost! That piece belongs on a different corner of his heart.";
+        boardSvg.classList.remove("shake-board");
+        void boardSvg.offsetWidth;
+        boardSvg.classList.add("shake-board");
+      }
+    }
+
+    document.querySelectorAll(".heart-slot").forEach((slotEl) => {
+      slotEl.addEventListener("click", () => handleSlotTap(slotEl));
+      slotEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          handleSlotTap(slotEl);
+        }
+      });
+    });
+
+    document.getElementById("puzzle-reset-btn").addEventListener("click", () => {
+      placedPieces.clear();
+      selectedPieceId = null;
+      boardSvg.classList.remove("heart-complete", "heart-healed");
+      puzzleCompleteBox.classList.add("hidden");
+      puzzleProgress.textContent = "0 of 4 pieces fixed";
+      puzzleProgressIcon.innerHTML = "&#128148;";
+      puzzleStatus.textContent = "Step 1: Tap a broken piece below, then tap its matching spot on the heart!";
+      ["tl", "tr", "bl", "br"].forEach((id) => {
+        document.getElementById(`filled-${id}`).style.opacity = "0";
+        document.getElementById(`hint-${id}`).style.opacity = "0.65";
+        document.getElementById(`word-${id}`).style.opacity = "0";
+        const slot = document.querySelector(`.heart-slot[data-slot="${id}"]`);
+        if (slot) slot.classList.remove("placed");
+      });
+      buildPuzzleTray();
+    });
+
+    buildPuzzleTray();
+
+    // Apology Letter Send / Copy handlers
+    const apologyInput = document.getElementById("apology-input");
+    const apologyFeedback = document.getElementById("apology-feedback");
+    const harishPhone = "918220736025";
+
+    document.getElementById("apology-wa-btn").addEventListener("click", (e) => {
+      const text = apologyInput.value.trim();
+      if (!text) {
+        apologyFeedback.textContent = "Write a little note first, Pretty!";
+        return;
+      }
+      const encoded = encodeURIComponent(text);
+      const url = harishPhone
+        ? `https://wa.me/${harishPhone}?text=${encoded}`
+        : `https://wa.me/?text=${encoded}`;
+      const rect = e.target.getBoundingClientRect();
+      spawnHearts(rect.left + rect.width / 2, rect.top, 20);
+      apologyFeedback.textContent = "Opening WhatsApp with your apology letter…";
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("apology-copy-btn").addEventListener("click", (e) => {
+      const text = apologyInput.value.trim();
+      if (!text) {
+        apologyFeedback.textContent = "Write a little note first, Pretty!";
+        return;
+      }
+      const rect = e.target.getBoundingClientRect();
+      spawnHearts(rect.left + rect.width / 2, rect.top, 14);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          apologyFeedback.textContent = "Copied! Now paste & send it to Harish.";
+        }).catch(() => {
+          apologyInput.select();
+          document.execCommand("copy");
+          apologyFeedback.textContent = "Copied! Now paste & send it to Harish.";
+        });
+      } else {
+        apologyInput.select();
+        document.execCommand("copy");
+        apologyFeedback.textContent = "Copied! Now paste & send it to Harish.";
+      }
+    });
+
+    // ==============================
+    // 7. 8 DOODLE GIFT BOXES (REASONS I LOVE YOU)
+    // ==============================
+    const gifts = [
+      { num: 1, color: "#e05a6d", ribbon: "#f3c14b", reason: "Pretty eyes" },
+      { num: 2, color: "#4a7c5f", ribbon: "#fbe6e4", reason: "Cute oota pallu smile" },
+      { num: 3, color: "#d99b26", ribbon: "#3b2820", reason: "Your feet" },
+      { num: 4, color: "#c0394d", ribbon: "#fff8ee", reason: "Staying through all our fights" },
+      { num: 5, color: "#2f5d46", ribbon: "#f3c14b", reason: "Everything you did for me" },
+      { num: 6, color: "#e05a6d", ribbon: "#fff8ee", reason: "Buying things & gifts for me" },
+      { num: 7, color: "#d99b26", ribbon: "#fbe6e4", reason: "That I’m your first person in everything" },
+      { num: 8, color: "#c0394d", ribbon: "#f3c14b", reason: "Avlo tha... point ila" }
+    ];
+
+    const giftGrid = document.getElementById("gift-grid");
+    const giftProgress = document.getElementById("gift-progress");
+    const openedSet = new Set();
+
+    gifts.forEach((g) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "gift-card hand-border p-3.5 min-h-[168px] flex flex-col items-center justify-center text-center relative";
+      card.style.background = "#fffdf9";
+      card.setAttribute("aria-label", `Open gift box ${g.num}`);
+
+      card.innerHTML = `
+        <div class="gift-front flex flex-col items-center justify-center">
+          <svg width="74" height="74" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+            <path d="M34 19 C24 8 15 14 23 21 Z" fill="${g.ribbon}" stroke="#3b2820" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M34 19 C44 8 53 14 45 21 Z" fill="${g.ribbon}" stroke="#3b2820" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="13" y="27" width="42" height="32" rx="4" fill="${g.color}" stroke="#3b2820" stroke-width="2.2"/>
+            <rect x="10" y="19" width="48" height="10" rx="3" fill="${g.color}" stroke="#3b2820" stroke-width="2.2"/>
+            <rect x="30" y="19" width="8" height="40" fill="${g.ribbon}" stroke="#3b2820" stroke-width="1.8"/>
+          </svg>
+          <span class="text-sm font-bold text-[#63493e] mt-1">Gift #${g.num} &bull; Tap!</span>
+        </div>
+        <div class="gift-revealed flex-col items-center justify-center h-full px-1">
+          <span class="text-sm font-bold text-[#c0394d] mb-1.5">#${g.num} &#10084;</span>
+          <p class="text-sm text-[#3b2820] leading-snug">${g.reason}</p>
+        </div>
+      `;
+
+      card.addEventListener("click", () => {
+        if (!card.classList.contains("opened")) {
+          card.classList.add("opened");
+          card.style.background = "#fbe6e4";
+          openedSet.add(g.num);
+          giftProgress.innerHTML = openedSet.size === gifts.length
+            ? "All 8 gifts unwrapped! &#10084;"
+            : `${openedSet.size} of ${gifts.length} gifts unwrapped`;
+          const rect = card.getBoundingClientRect();
+          spawnHearts(rect.left + rect.width / 2, rect.top + rect.height / 2, 14);
+        }
+      });
+
+      giftGrid.appendChild(card);
+    });
+
+    // ==============================
+    // 8. VIRTUAL HUG BUTTON
+    // ==============================
+    let hugCount = 0;
+    const hugMessages = [
+      "Hug delivered straight to Harish’s heart! &#10084;",
+      "Sending a double-tight Christmas hug right back to you, Pretty!",
+      "Okay, now I really want to marry you and hug you forever.",
+      "Infinite hugs unlocked for our lifetime together! &#10084;"
+    ];
+    document.getElementById("hug-btn").addEventListener("click", (e) => {
+      const rect = e.target.getBoundingClientRect();
+      spawnHearts(rect.left + rect.width / 2, rect.top, 32);
+      document.getElementById("hug-msg").innerHTML =
+        hugMessages[Math.min(hugCount, hugMessages.length - 1)];
+      hugCount++;
+    });
+
+    // ==============================
+    // 9. SECTION 04: LOVE DETECTOR
+    // ==============================
+    const thumbPad = document.getElementById("thumb-pad");
+    const detectorCard = document.getElementById("detector-card");
+    const detectorStatus = document.getElementById("detector-status");
+    const detectorBar = document.getElementById("detector-bar");
+    const detectorPercent = document.getElementById("detector-percent");
+    const detectorResultBox = document.getElementById("detector-result-box");
+    const detectorResultTitle = document.getElementById("detector-result-title");
+    const detectorResultText = document.getElementById("detector-result-text");
+    const detectorRetryBtn = document.getElementById("detector-retry-btn");
+
+    let scanAttempt = 0; // 0 = prank 1%, 1 = real 95%
+    let isHolding = false;
+    let holdStart = 0;
+    let holdRaf = null;
+    const HOLD_DURATION = 2200; // ms she needs to keep holding
+
+    function finishLoveScan() {
+      isHolding = false;
+      cancelAnimationFrame(holdRaf);
+      thumbPad.classList.remove("scanning");
+
+      if (scanAttempt === 0) {
+        // First attempt: prank FAIL 1%!
+        scanAttempt = 1;
+        detectorBar.style.transition = "width 0.35s ease";
+        detectorBar.style.width = "4%";
+        detectorBar.style.background = "#3b2820";
+        detectorPercent.innerHTML = `<span class="text-[#c0394d]">1%</span>`;
+        detectorStatus.textContent = "Scan Failed! Wait a second...";
+        detectorResultBox.classList.remove("hidden");
+        detectorResultBox.style.background = "#fbe6e4";
+        detectorResultTitle.innerHTML = "FAIL! Only 1%?! &#128561;";
+        detectorResultText.innerHTML = "Kidding! &#128514; Let’s do the real test — hold your thumb again!";
+        detectorRetryBtn.innerHTML = "Reset &amp; hold again &#10084;";
+        detectorRetryBtn.classList.remove("hidden");
+        detectorCard.classList.remove("shake-board");
+        void detectorCard.offsetWidth;
+        detectorCard.classList.add("shake-board");
+      } else {
+        // Second attempt: REAL 95% result!
+        detectorBar.style.transition = "width 0.55s ease";
+        detectorBar.style.width = "95%";
+        detectorBar.style.background = "#c0394d";
+        detectorPercent.innerHTML = `<span class="text-[#c0394d]">95%</span> &#10084;`;
+        detectorStatus.textContent = "Real result unlocked!";
+        detectorResultBox.classList.remove("hidden");
+        detectorResultBox.style.background = "#f6e0a5";
+        detectorResultTitle.innerHTML = "95% Love Detected! &#10084;";
+        detectorResultText.innerHTML = "Now that’s more like it, Pretty! (Saving the last 5% for when we’re married &#128141;)";
+        const rect = detectorCard.getBoundingClientRect();
+        spawnHearts(rect.left + rect.width / 2, rect.top + rect.height / 2, 42);
+        detectorRetryBtn.innerHTML = "Hold to scan again";
+        detectorRetryBtn.classList.remove("hidden");
+        scanAttempt = 0; // lets her replay the joke anytime
+      }
+    }
+
+    function updateHoldProgress(now) {
+      if (!isHolding) return;
+      const elapsed = now - holdStart;
+      const pct = Math.min(100, (elapsed / HOLD_DURATION) * 100);
+      detectorBar.style.width = `${pct}%`;
+
+      if (scanAttempt === 0) {
+        if (pct < 35) detectorStatus.textContent = "Hold steady… scanning thumbprint!";
+        else if (pct < 70) detectorStatus.textContent = "Reading heartbeats…";
+        else detectorStatus.textContent = "Almost done… keep holding!";
+      } else {
+        if (pct < 35) detectorStatus.textContent = "Recalibrating sensor…";
+        else if (pct < 70) detectorStatus.textContent = "Removing attitude glitch…";
+        else detectorStatus.textContent = "Measuring REAL love…";
+      }
+
+      detectorPercent.textContent = `${Math.round(pct)}%`;
+
+      if (elapsed >= HOLD_DURATION) {
+        finishLoveScan();
+        return;
+      }
+      holdRaf = requestAnimationFrame(updateHoldProgress);
+    }
+
+    function startHold(e) {
+      if (isHolding) return;
+      if (e.cancelable) e.preventDefault();
+      isHolding = true;
+      detectorResultBox.classList.add("hidden");
+      detectorRetryBtn.classList.add("hidden");
+      thumbPad.classList.add("scanning");
+      detectorBar.style.transition = "none";
+      detectorBar.style.background = "#d99b26";
+      detectorBar.style.width = "0%";
+      detectorPercent.textContent = "0%";
+      holdStart = performance.now();
+      holdRaf = requestAnimationFrame(updateHoldProgress);
+    }
+
+    function cancelHold() {
+      if (!isHolding) return;
+      isHolding = false;
+      cancelAnimationFrame(holdRaf);
+      thumbPad.classList.remove("scanning");
+      detectorBar.style.transition = "width 0.25s ease";
+      detectorBar.style.width = "0%";
+      detectorPercent.textContent = "";
+      detectorStatus.textContent = "Keep holding your thumb down! Don’t lift early &#128070;";
+    }
+
+    thumbPad.addEventListener("pointerdown", startHold);
+    thumbPad.addEventListener("pointerup", cancelHold);
+    thumbPad.addEventListener("pointerleave", cancelHold);
+    thumbPad.addEventListener("pointercancel", cancelHold);
+    thumbPad.addEventListener("contextmenu", (e) => e.preventDefault());
+
+    detectorRetryBtn.addEventListener("click", () => {
+      detectorResultBox.classList.add("hidden");
+      detectorRetryBtn.classList.add("hidden");
+      detectorBar.style.transition = "width 0.25s ease";
+      detectorBar.style.width = "0%";
+      detectorPercent.textContent = "";
+      detectorStatus.innerHTML = "Press &amp; hold your thumb here &#128070;";
+      thumbPad.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  </script>
+</body>
+</html>
