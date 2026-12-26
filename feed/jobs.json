@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-25.3",
-  "updatedAt": "2026-12-25T21:10:00+05:30",
-  "count": 36,
+  "version": "2026-12-26.1",
+  "updatedAt": "2026-12-26T17:35:00+05:30",
+  "count": 37,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -641,7 +641,7 @@
       "stage": "To Apply",
       "priority": "Low",
       "source": "Instagram",
-      "deadline": "No deadline (posted 8 Dec 2026)",
+      "deadline": "2027-01-14 (Bayt mirror)",
       "acceptability": "Medium-Low",
       "visa": "Not stated",
       "cvPortfolio": "Environment CV + 3d portfolio",
@@ -710,6 +710,26 @@
       "appliedDate": "2026-12-22",
       "followUpDate": "2026-12-28",
       "description": "This Dubai role, recruited by Gulf Workforce for an unnamed client, is for an AI-fluent 3D Game Artist creating game-ready characters, props and environments. Responsibilities include modelling, texturing and implementing assets in Unity or Unreal Engine, maintaining PBR workflows and real-time performance standards, and collaborating with the art director and development team. AI tools are used for concept references and material exploration, AI-generated assets are refined to production quality, and reusable prompts and workflows are built for the team. Requirements are three or more years of professional 3D game art experience, or strong production-quality personal work with at least two years professionally, plus a portfolio of game-ready assets. Tool expectations cover Blender or Maya, Substance Painter, Photoshop and ZBrush, knowledge of Unity or Unreal, practical AI-assisted workflow experience, fluent English, and being UAE-based or willing to relocate. Pay was AED 14,000–22,000/month with employer-paid visa, medical insurance, Emirates ID processing and relocation costs. The listing appears closed, consistent with the lead's closed-24-Dec note."
+    },
+    {
+      "id": "muse_ash-games-studio-3d-artist",
+      "rank": 37,
+      "role": "3D Artist",
+      "company": "Ash Games Studio",
+      "location": "Remote (Saudi studio), freelance to FT",
+      "url": "https://ashgamesstudio.com/pages/jobs/3d-artist.html",
+      "salary": "Not listed (aggregator SAR 8,333-15,000/mo unverified)",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "Company careers",
+      "deadline": "No deadline",
+      "acceptability": "Medium",
+      "visa": "Not stated (remote-first)",
+      "cvPortfolio": "Environment CV + 3d portfolio",
+      "notes": "Live-verified 26 Dec 2026 on company careers. Environments/props/set pieces for Nomad: The Legend of Zarqa; brief shared after intro call, engine/tools not stated, paid trial possible.",
+      "autoFollowUp": true,
+      "createdAt": 1798262100000,
+      "description": "Ash Games Studio, a Saudi-born studio with a global remote team, is hiring a 3D Artist, freelance moving to full-time, to model environments, props and set pieces for Nomad: The Legend of Zarqa working with the art lead. This is a direct environment and props fit. The studio hires for taste and ownership over years of experience, and a paid trial is possible. Gaps and unknowns: the brief and scope are shared only after an intro call, engine and tools are not stated on the careers page, and no visa or relocation is stated as the role is remote-first. Salary is not on the company page; an aggregator claim of SAR 8,333-15,000 per month is unverified. Live-verified 26 Dec 2026 on the company careers page."
     }
   ]
 }
