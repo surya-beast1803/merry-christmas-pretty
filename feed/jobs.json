@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-26.1",
-  "updatedAt": "2026-12-26T17:35:00+05:30",
-  "count": 37,
+  "version": "2026-12-26.2",
+  "updatedAt": "2026-12-26T19:23:00+05:30",
+  "count": 40,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -120,8 +120,28 @@
       "description": "Ubisoft Abu Dhabi is hiring a Senior Technical Artist to work between Art and Programming, solving technical challenges, improving pipelines, creating tools, optimising art production and maintaining stability without losing visual fidelity. Daily work includes supporting art and tech teams, driving in-game asset implementation and integration, creating benchmark assets and processes that explain project constraints, acting as the art-side contact for process or performance problems, and documenting technical-art features and tools clearly for the wider team. Tool and script development may cover Unity, Maya, 3ds Max, Photoshop, Substance Designer, other 2D/3D software and in-house tools. Requirements include thorough Unity knowledge; high proficiency in an area such as modelling and texturing, VFX, rendering, post-processing, rigging and animation, or shaders; strong 3ds Max, Maya, Substance Painter/Designer, ZBrush and Photoshop skills; node-based Shader Graph, VFX Graph and Substance Designer experience; and extensive Python, C# or MaxScript scripting. JIRA, Git or Perforce, mobile-to-console experience and clear documentation are expected. The role asks for five-plus years as a technical artist and three or more shipped Unity games across mobile, PC or console. HLSL/GLSL, concept art and varied art styles are pluses. Salary and visa terms are not listed."
     },
     {
-      "id": "muse_yallaplay-mobile-game-developer-ai-first-unity",
+      "id": "muse_agile-consultants-client-3d-visualizer",
       "rank": 7,
+      "role": "3D Visualizer",
+      "company": "Agile Consultants (client)",
+      "location": "Dubai",
+      "url": "https://www.agileconsultants.ae/jobs/3d-visualizer-1",
+      "salary": "AED 8,000-15,000/mo",
+      "stage": "To Apply",
+      "priority": "Low",
+      "source": "Instagram",
+      "deadline": "2027-01-14 (Bayt mirror)",
+      "acceptability": "Medium-Low",
+      "visa": "Not stated",
+      "cvPortfolio": "Environment CV + 3d portfolio",
+      "notes": "Verified 25 Dec 2026 via Instagram post + Agile job page (code 377/001/618). Luxury interior fit-out/joinery; AI viz tools (ComfyUI etc.) fit, but requires 5+ yrs WITH previous UAE experience + 3ds Max/Corona/V-Ray core — stretch. IG: https://www.instagram.com/p/DgzIaJ4PkMJ/",
+      "autoFollowUp": true,
+      "createdAt": 1798207177000,
+      "description": "Agile Consultants is recruiting a Dubai-based 3D Visualizer for an unnamed client specialising in luxury interior fit-out, bespoke joinery and furniture manufacturing. You would produce photorealistic visualisations for luxury retail, hospitality, commercial and high-end residential projects, turning drawings, sketches and specifications into detailed models of interiors, furniture, joinery, display units and retail fixtures. The role covers lighting, materials, finishes, camera composition, client presentation visuals, revisions from feedback, post-production, and maintaining model, material and texture libraries across several assignments at once. AI-assisted design is a core expectation: using tools such as ComfyUI, Midjourney, Stable Diffusion, Firefly or Veras for concepts, iterations, enhancement and post-production, then refining outputs to technical accuracy. Requirements include a relevant degree or diploma, at least five years of visualisation experience including previous UAE experience, fit-out/joinery/luxury furniture background, strong 3ds Max with Corona and/or V-Ray, AutoCAD and Photoshop, and a mandatory portfolio. Salary is AED 8,000–15,000/month; visa terms are not stated."
+    },
+    {
+      "id": "muse_yallaplay-mobile-game-developer-ai-first-unity",
+      "rank": 8,
       "role": "Mobile Game Developer (AI-first Unity)",
       "company": "YallaPlay",
       "location": "Remote / Yas Island, Abu Dhabi",
@@ -141,7 +161,7 @@
     },
     {
       "id": "muse_caliberly-unity-developer",
-      "rank": 8,
+      "rank": 9,
       "role": "Unity Developer",
       "company": "Caliberly",
       "location": "Dubai",
@@ -160,7 +180,7 @@
     },
     {
       "id": "muse_b-u-t-digital-senior-3d-artist",
-      "rank": 9,
+      "rank": 10,
       "role": "Senior 3D Artist",
       "company": "B·U·T digital",
       "location": "Dubai on-site",
@@ -180,7 +200,7 @@
     },
     {
       "id": "muse_tojgames-mid-level-unity-developer",
-      "rank": 10,
+      "rank": 11,
       "role": "Mid-level Unity Developer",
       "company": "TOJGAMES",
       "location": "Dubai on-site",
@@ -199,7 +219,7 @@
     },
     {
       "id": "muse_rayqube-unity-3d-artist",
-      "rank": 11,
+      "rank": 12,
       "role": "Unity 3D Artist",
       "company": "Rayqube",
       "location": "Dubai remote",
@@ -218,7 +238,7 @@
     },
     {
       "id": "muse_aether-pixels-3d-environment-artist-6-mo-contract",
-      "rank": 12,
+      "rank": 13,
       "role": "3D Environment Artist (6-mo contract)",
       "company": "Aether Pixels",
       "location": "Remote",
@@ -237,7 +257,7 @@
     },
     {
       "id": "muse_warforge-studio-senior-technical-artist",
-      "rank": 13,
+      "rank": 14,
       "role": "Senior Technical Artist",
       "company": "WarForge Studio",
       "location": "Doha / remote anywhere",
@@ -257,7 +277,7 @@
     },
     {
       "id": "muse_zia-creative-network-3d-artist-animator-ai",
-      "rank": 14,
+      "rank": 15,
       "role": "3D Artist & Animator (AI)",
       "company": "ZIA Creative Network",
       "location": "Dubai in-person",
@@ -276,7 +296,7 @@
     },
     {
       "id": "muse_pinnacle-real-time-3d-developer-x3",
-      "rank": 15,
+      "rank": 16,
       "role": "Real-time 3D Developer (x3)",
       "company": "Pinnacle",
       "location": "Dubai on-site",
@@ -295,7 +315,7 @@
     },
     {
       "id": "muse_first-contestant-technical-artist",
-      "rank": 16,
+      "rank": 17,
       "role": "Technical Artist",
       "company": "First Contestant",
       "location": "Dubai or Trivandrum",
@@ -315,7 +335,7 @@
     },
     {
       "id": "muse_spoilz-technical-artist-unity",
-      "rank": 17,
+      "rank": 18,
       "role": "Technical Artist (Unity)",
       "company": "Spoilz",
       "location": "Riyadh, Saudi Arabia",
@@ -335,7 +355,7 @@
     },
     {
       "id": "muse_crewlia-micro1-technical-3d-artist-simulation-digital-twins-contract",
-      "rank": 18,
+      "rank": 19,
       "role": "Technical 3D Artist (Simulation & Digital Twins, contract)",
       "company": "Crewlia / micro1",
       "location": "Remote contract",
@@ -355,7 +375,7 @@
     },
     {
       "id": "muse_digital-shamans-environment-artist-ue5-freelance",
-      "rank": 19,
+      "rank": 20,
       "role": "Environment Artist (UE5) - Freelance",
       "company": "Digital Shamans",
       "location": "Remote worldwide, per assignment",
@@ -391,7 +411,7 @@
       "autoFollowUp": true,
       "createdAt": 1798208001000,
       "description": "Keywords Studios' Sperasoft team in Abu Dhabi is hiring a Senior 3D Environment/Prop Artist, full-time permanent on-site/hybrid. Requirements: 4+ years environment/props art with portfolio, modelling/sculpting/texturing in 3ds Max/Maya/ZBrush/Photoshop or similar, Unity/Unreal/Frostbite familiarity, and poly/texture-budget optimisation. The listing offers a competitive salary and relocation and visa application support when applicable; an aggregator salary band of AED 180,000-300,000 per year is unverified. A near-identical Senior 3D Material Artist variant exists, likely the same art-team pipeline. No deadline is shown.",
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "muse_abu-dhabi-3d-designer-vr-muzafar-ali-post",
@@ -411,11 +431,31 @@
       "autoFollowUp": true,
       "createdAt": 1798208002000,
       "description": "A LinkedIn hiring post by Muzafar Ali (30 November 2026) seeks a 3D Designer in Abu Dhabi with 2-3 years of 3D modelling, asset creation and VR environment development, strong Unity 3D and Unreal skills, and experience integrating and optimising assets for VR. The employer is not named in the post and no salary, visa or deadline is stated; application is via the link in the post. Verify the employer's identity and relocation/visa terms before sharing documents.",
-      "rank": 21
+      "rank": 22
+    },
+    {
+      "id": "muse_digital-shamans-senior-3d-artist-contract-unity-environment-freelance",
+      "rank": 23,
+      "role": "Senior 3D Artist (Contract) / Unity Senior Environment Artist (Freelance)",
+      "company": "Digital Shamans",
+      "location": "Remote worldwide, per assignment",
+      "url": "https://digital_shamans.artstation.com/blog/74Br/work-opportunities",
+      "salary": "Rate not listed - ask first",
+      "stage": "To Apply",
+      "priority": "Medium-High",
+      "source": "ArtStation studio page - live-checked 26 Dec",
+      "deadline": "No deadline",
+      "acceptability": "Medium-High",
+      "visa": "No (freelance/contract; core-team conversion UK/English residents only)",
+      "cvPortfolio": "Environment/Technical CV + 3d/VR portfolio",
+      "notes": "Live-verified 26 Dec evening on studio work-opportunities page (distinct from UE5 freelance lead). Senior 3D Artist contract: 5+ yrs, modular workflows, engine production. Unity Senior Environment freelance: Quest 3 VR shooter expansion, level art/lighting/lightmaps/modular - strong VR fit, gaps 6+ yrs + released Unity title required. Also Experienced 3D Artist freelance (3+). Apply by email on page; confirm rate before test work.",
+      "autoFollowUp": true,
+      "createdAt": 1798293180000,
+      "description": "Digital Shamans, a game-art outsourcing studio, lists several remote freelance/contract roles on its ArtStation work-opportunities page, live-checked 26 Dec 2026, distinct from its UE5 Environment Artist freelance lead already tracked. The Senior 3D Artist contract is remote from anywhere in the world on a fixed-term contract with flexible hours: create game assets and environments across realistic to stylised styles, work with internal and external teams, mentor junior artists, and contribute to pipelines and style guides. It asks for 5+ years of relevant experience, production proficiency in game engines, and strong modular asset workflows. The Unity Senior Environment Artist freelance role builds expansion content for a realistic VR shooter on Oculus Quest 3 in Unity: combat arenas, level art, set dressing, lighting, lightmap baking, collisions/occluders, modular and hero assets, daily Quest 3 testing; it asks for 6+ years and at least one released Unity title, so it is the stretch variant. An Experienced 3D Artist freelance role (3+ years) is also listed. Apply by email on the page; rate is not listed, so confirm rate before any test work. Core-team conversion is limited to UK/English residents; freelance itself is worldwide."
     },
     {
       "id": "muse_tojgames-senior-unity-developer",
-      "rank": 22,
+      "rank": 24,
       "role": "Senior Unity Developer",
       "company": "TOJGAMES",
       "location": "Dubai on-site",
@@ -434,7 +474,7 @@
     },
     {
       "id": "muse_analog-senior-3d-artist-generalist",
-      "rank": 23,
+      "rank": 25,
       "role": "Senior 3D Artist (Generalist)",
       "company": "Analog",
       "location": "Abu Dhabi on-site",
@@ -453,7 +493,7 @@
     },
     {
       "id": "muse_ilogos-game-studios-unity-technical-artist-part-time",
-      "rank": 24,
+      "rank": 26,
       "role": "Unity Technical Artist (part-time)",
       "company": "iLogos Game Studios",
       "location": "Worldwide remote",
@@ -489,7 +529,7 @@
       "autoFollowUp": true,
       "createdAt": 1798208003000,
       "description": "Paradox Software House lists a contract Unity Developer (Immersive Solutions) role on GulfTalent, shown under Dubai but described as remote/hybrid with Lebanon preferred, paying USD 1,500-2,500 per month inclusive. Requirements: 2+ years Unity, strong C# and OOP, Git; AR/VR/MR experience, XR optimisation, AI integration and SDK/API/hardware integration are nice-to-haves. No visa or relocation is mentioned, so this is a remote contract rather than a UAE visa route.",
-      "rank": 25
+      "rank": 27
     },
     {
       "id": "muse_pepup-unity-developer",
@@ -509,7 +549,7 @@
       "autoFollowUp": true,
       "createdAt": 1798208004000,
       "description": "PepUp Studios' careers page lists three Dubai openings - Unity Developer, Senior Game Developer (Casual Games) and Game Artist - but individual role pages are titled Delhi, a location conflict to confirm before applying. The Unity Developer role involves implementing game functionality with efficient, reusable code and performance optimisation; NaukriGulf copies are 30+ days old (1-4 years). No salary or visa/relocation is stated.",
-      "rank": 26
+      "rank": 28
     },
     {
       "id": "muse_beffio-senior-technical-artist-unity",
@@ -529,7 +569,7 @@
       "autoFollowUp": true,
       "createdAt": 1798208005000,
       "description": "Beffio Studios is hiring a Senior Technical Artist (Unity3D, Shaders and Tools), full-time/long-term remote with an international team, listed under Europe. Requirements: 5+ years technical art in games, Shader Graph/HLSL, URP/HDRP as a bonus, tools and scripts in Python/C#, and profiling/optimisation experience in commercially released productions. Posted October 2026 with no deadline. India-based eligibility is not stated and should be confirmed.",
-      "rank": 27
+      "rank": 29
     },
     {
       "id": "muse_upwork-senior-unity-6-urp-scene-technical-developer",
@@ -549,11 +589,71 @@
       "autoFollowUp": true,
       "createdAt": 1798208006000,
       "description": "An Upwork client seeks a Senior Unity 6 (URP) Scene and Technical Developer for a realistic PC game: USD 25-60 per hour, over 30 hours per week, 3-6 months, remote. Work includes URP scene assembly, baked/mixed global illumination, Shader Graph/HLSL PBR polish, profiling to 60 FPS, and an explicitly AI-fluent workflow. Posted 12 December 2026; 50+ proposals with several already interviewing, so it is cooling fast. NDA and sandbox/screenshare start.",
-      "rank": 28
+      "rank": 30
+    },
+    {
+      "id": "muse_ash-games-studio-3d-artist",
+      "rank": 31,
+      "role": "3D Artist",
+      "company": "Ash Games Studio",
+      "location": "Remote (Saudi studio), freelance to FT",
+      "url": "https://ashgamesstudio.com/pages/jobs/3d-artist.html",
+      "salary": "Not listed (aggregator SAR 8,333-15,000/mo unverified)",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "Company careers",
+      "deadline": "No deadline",
+      "acceptability": "Medium",
+      "visa": "Not stated (remote-first)",
+      "cvPortfolio": "Environment CV + 3d portfolio",
+      "notes": "Live-verified 26 Dec 2026 on company careers. Environments/props/set pieces for Nomad: The Legend of Zarqa; brief shared after intro call, engine/tools not stated, paid trial possible.",
+      "autoFollowUp": true,
+      "createdAt": 1798262100000,
+      "description": "Ash Games Studio, a Saudi-born studio with a global remote team, is hiring a 3D Artist, freelance moving to full-time, to model environments, props and set pieces for Nomad: The Legend of Zarqa working with the art lead. This is a direct environment and props fit. The studio hires for taste and ownership over years of experience, and a paid trial is possible. Gaps and unknowns: the brief and scope are shared only after an intro call, engine and tools are not stated on the careers page, and no visa or relocation is stated as the role is remote-first. Salary is not on the company page; an aggregator claim of SAR 8,333-15,000 per month is unverified. Live-verified 26 Dec 2026 on the company careers page."
+    },
+    {
+      "id": "muse_rocket-game-talent-technical-artist-unity-contract",
+      "rank": 32,
+      "role": "Technical Artist (Unity, contract)",
+      "company": "Rocket Game Talent (client unnamed)",
+      "location": "Fully remote",
+      "url": "https://www.linkedin.com/posts/rocketgametalent_techartist-technicalartist-gamedevjobs-activity-7539479766723387393-0l9o",
+      "salary": "Not listed",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "LinkedIn hiring post - live-checked 26 Dec",
+      "deadline": "No deadline (starts mid-Jan 2027)",
+      "acceptability": "Medium",
+      "visa": "No (remote contract)",
+      "cvPortfolio": "Technical Artist CV + gameartist",
+      "notes": "Live-verified post 26 Dec (published 18 Dec). 4-5 month remote contract, possible extension, premium single-player first-person Unity PC adventure: lighting, shaders (Shader Graph/Amplify/HLSL - P-level fit), URP/HDRP, profiling, terrain/foliage. Gaps: at least one shipped title required, client unnamed, rate not listed - verify employer/rate/India eligibility before sharing documents.",
+      "autoFollowUp": true,
+      "createdAt": 1798293180000,
+      "description": "Rocket Game Talent is seeking an expert Technical Artist for an unnamed independent studio client building a premium single-player, first-person adventure in Unity for PC, per a LinkedIn hiring post published 18 Dec 2026 and live-checked 26 Dec. It is a fully remote contract (ICA) for 4-5 months with possible extension, starting mid-January 2027, joining a small senior team. You would light the world, tune shaders, shape terrain, foliage and sky, and keep frame rate healthy. Requirements: 5+ years as a technical artist or as an environment/lighting artist with a strong technical side, at least one shipped title, expert Unity lighting, URP or HDRP, profiling, terrain and foliage, and shader authoring in Shader Graph, Amplify or HLSL; VFX Graph or Particle System experience is a plus. Shader/Amplify/HLSL and Unity lighting/profiling are direct strengths; gaps are the shipped-title requirement, the unnamed client, and no rate listed, so verify employer, rate and India eligibility before sharing documents. Apply via the contact in the post."
+    },
+    {
+      "id": "muse_kluge-interactive-technical-artist-mid-senior",
+      "rank": 33,
+      "role": "Technical Artist (Mid/Senior)",
+      "company": "Kluge Interactive",
+      "location": "Fully remote (contractor)",
+      "url": "https://hitmarker.net/jobs/kluge-interactive-technical-artist-mid-senior-1261037",
+      "salary": "Contractor rate by experience (not listed)",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "Hitmarker - live-checked 26 Dec",
+      "deadline": "No deadline",
+      "acceptability": "Medium",
+      "visa": "No (remote contractor)",
+      "cvPortfolio": "Technical Artist CV + gameartist/VR portfolio",
+      "notes": "Live-checked 26 Dec on Hitmarker. VR studio (Synth Riders): 5+ yrs Unity, Blender mandatory, shaders/materials/lighting, tools/scripts, mobile optimisation; VR experience desired - strong XR fit. Gaps: mobile game development experience required, contractor rate and India eligibility not stated - verify before applying.",
+      "autoFollowUp": true,
+      "createdAt": 1798293180000,
+      "description": "Kluge Interactive, the immersive VR studio behind Synth Riders, is hiring a Mid/Senior Technical Artist, fully remote as a contractor with a rate based on experience and possible full-time conversion, live-checked 26 Dec 2026 on Hitmarker. You would work with art, design and programming teams on VR and mobile titles, create and optimise shaders, materials and lighting for environments and characters, build tools and scripts for art/animation pipelines, and troubleshoot technical art issues. Minimum requirements: mobile game development and mobile optimisation experience, 2-3 years in a similar role, 5+ years with Unity, asset-creation skills, and full proficiency in Blender as the mandatory tool, across realistic to stylised directions. VR experience, scripting, and asset optimisation are desired. Unity, Blender, shaders and VR are direct fits; gaps are the mobile-game-development requirement, and the contractor rate and India eligibility are not stated, so verify before applying."
     },
     {
       "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
-      "rank": 29,
+      "rank": 34,
       "role": "Creature & World Artist / 3D Artist (Mid/Senior) - BELTFED",
       "company": "Hello World Studios",
       "location": "Abu Dhabi WFH",
@@ -573,7 +673,7 @@
     },
     {
       "id": "muse_stantec-3d-interior-visualizer",
-      "rank": 30,
+      "rank": 35,
       "role": "3D Interior Visualizer",
       "company": "Stantec",
       "location": "Dubai",
@@ -592,7 +692,7 @@
     },
     {
       "id": "muse_jobgether-partner-ai-native-game-dev-or-artist",
-      "rank": 31,
+      "rank": 36,
       "role": "AI-Native Game Dev or Artist",
       "company": "Jobgether (partner)",
       "location": "UAE/Dubai",
@@ -612,7 +712,7 @@
     },
     {
       "id": "muse_adgeco-group-3d-visualizer-architect",
-      "rank": 32,
+      "rank": 37,
       "role": "3D Visualizer Architect",
       "company": "Adgeco Group",
       "location": "Abu Dhabi",
@@ -631,28 +731,8 @@
       "description": "Adgeco Group is hiring a 3D Visualizer Architect in Abu Dhabi, centred on interior design visualisation. The role involves interpreting architectural drawings, 2D CAD files and other model data to produce photorealistic stills, animations, walkthroughs, flythroughs and client presentations, working closely with architects, designers and the visualisation team. Day-to-day work spans modelling from minimal drafts, texturing, lighting, compositing, retouching and post-production in tools such as Photoshop and After Effects, plus presenting visuals to colleagues and clients. Expert-level Unreal Engine work is mandatory, including Datasmith conversion from 3ds Max, GPU Lightmass and VR experiences. The broader tool list is extensive: AutoCAD, 3ds Max, V-Ray, Corona, Lumion, SketchUp, Illustrator, Blender and Rhino. Requirements include an architecture or visualisation qualification, proven high-quality Unreal-based architectural/interior imagery, at least two years as a 3D visualizer, a strong interior portfolio, and outstanding French and English. Salary and visa terms are not stated, and flexibility for extra hours is expected."
     },
     {
-      "id": "muse_agile-consultants-client-3d-visualizer",
-      "rank": 33,
-      "role": "3D Visualizer",
-      "company": "Agile Consultants (client)",
-      "location": "Dubai",
-      "url": "https://www.agileconsultants.ae/jobs/3d-visualizer-1",
-      "salary": "AED 8,000-15,000/mo",
-      "stage": "To Apply",
-      "priority": "Low",
-      "source": "Instagram",
-      "deadline": "2027-01-14 (Bayt mirror)",
-      "acceptability": "Medium-Low",
-      "visa": "Not stated",
-      "cvPortfolio": "Environment CV + 3d portfolio",
-      "notes": "Verified 25 Dec 2026 via Instagram post + Agile job page (code 377/001/618). Luxury interior fit-out/joinery; AI viz tools (ComfyUI etc.) fit, but requires 5+ yrs WITH previous UAE experience + 3ds Max/Corona/V-Ray core — stretch. IG: https://www.instagram.com/p/DgzIaJ4PkMJ/",
-      "autoFollowUp": true,
-      "createdAt": 1798207177000,
-      "description": "Agile Consultants is recruiting a Dubai-based 3D Visualizer for an unnamed client specialising in luxury interior fit-out, bespoke joinery and furniture manufacturing. You would produce photorealistic visualisations for luxury retail, hospitality, commercial and high-end residential projects, turning drawings, sketches and specifications into detailed models of interiors, furniture, joinery, display units and retail fixtures. The role covers lighting, materials, finishes, camera composition, client presentation visuals, revisions from feedback, post-production, and maintaining model, material and texture libraries across several assignments at once. AI-assisted design is a core expectation: using tools such as ComfyUI, Midjourney, Stable Diffusion, Firefly or Veras for concepts, iterations, enhancement and post-production, then refining outputs to technical accuracy. Requirements include a relevant degree or diploma, at least five years of visualisation experience including previous UAE experience, fit-out/joinery/luxury furniture background, strong 3ds Max with Corona and/or V-Ray, AutoCAD and Photoshop, and a mandatory portfolio. Salary is AED 8,000–15,000/month; visa terms are not stated."
-    },
-    {
       "id": "muse_skills-hub-recruitment-client-2d-3d-web-and-app-developer-project",
-      "rank": 34,
+      "rank": 38,
       "role": "2D & 3D Web and App Developer (project)",
       "company": "Skills Hub Recruitment (client)",
       "location": "UAE remote, contract",
@@ -672,7 +752,7 @@
     },
     {
       "id": "muse_fuse-energy-motion-designer-art-director",
-      "rank": 35,
+      "rank": 39,
       "role": "Motion Designer / Art Director",
       "company": "Fuse Energy",
       "location": "Dubai",
@@ -692,7 +772,7 @@
     },
     {
       "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
-      "rank": 36,
+      "rank": 40,
       "role": "3D Game Artist (AI-Fluent)",
       "company": "Client of Gulf Workforce",
       "location": "Dubai",
@@ -710,26 +790,6 @@
       "appliedDate": "2026-12-22",
       "followUpDate": "2026-12-28",
       "description": "This Dubai role, recruited by Gulf Workforce for an unnamed client, is for an AI-fluent 3D Game Artist creating game-ready characters, props and environments. Responsibilities include modelling, texturing and implementing assets in Unity or Unreal Engine, maintaining PBR workflows and real-time performance standards, and collaborating with the art director and development team. AI tools are used for concept references and material exploration, AI-generated assets are refined to production quality, and reusable prompts and workflows are built for the team. Requirements are three or more years of professional 3D game art experience, or strong production-quality personal work with at least two years professionally, plus a portfolio of game-ready assets. Tool expectations cover Blender or Maya, Substance Painter, Photoshop and ZBrush, knowledge of Unity or Unreal, practical AI-assisted workflow experience, fluent English, and being UAE-based or willing to relocate. Pay was AED 14,000–22,000/month with employer-paid visa, medical insurance, Emirates ID processing and relocation costs. The listing appears closed, consistent with the lead's closed-24-Dec note."
-    },
-    {
-      "id": "muse_ash-games-studio-3d-artist",
-      "rank": 37,
-      "role": "3D Artist",
-      "company": "Ash Games Studio",
-      "location": "Remote (Saudi studio), freelance to FT",
-      "url": "https://ashgamesstudio.com/pages/jobs/3d-artist.html",
-      "salary": "Not listed (aggregator SAR 8,333-15,000/mo unverified)",
-      "stage": "To Apply",
-      "priority": "Medium",
-      "source": "Company careers",
-      "deadline": "No deadline",
-      "acceptability": "Medium",
-      "visa": "Not stated (remote-first)",
-      "cvPortfolio": "Environment CV + 3d portfolio",
-      "notes": "Live-verified 26 Dec 2026 on company careers. Environments/props/set pieces for Nomad: The Legend of Zarqa; brief shared after intro call, engine/tools not stated, paid trial possible.",
-      "autoFollowUp": true,
-      "createdAt": 1798262100000,
-      "description": "Ash Games Studio, a Saudi-born studio with a global remote team, is hiring a 3D Artist, freelance moving to full-time, to model environments, props and set pieces for Nomad: The Legend of Zarqa working with the art lead. This is a direct environment and props fit. The studio hires for taste and ownership over years of experience, and a paid trial is possible. Gaps and unknowns: the brief and scope are shared only after an intro call, engine and tools are not stated on the careers page, and no visa or relocation is stated as the role is remote-first. Salary is not on the company page; an aggregator claim of SAR 8,333-15,000 per month is unverified. Live-verified 26 Dec 2026 on the company careers page."
     }
   ]
 }
