@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27.2",
-  "updatedAt": "2026-12-27T19:23:21+05:30",
+  "version": "2026-12-28.1",
+  "updatedAt": "2026-12-28T00:12:20+05:30",
   "count": 42,
   "leads": [
     {
@@ -11,17 +11,18 @@
       "location": "Dubai",
       "url": "https://www.bayt.com/en/uae/jobs/game-artist-unity-unreal-engine-75520635/",
       "salary": "AED 90,000-150,000/yr (mirror)",
-      "stage": "To Apply",
+      "stage": "Applied",
       "priority": "High",
       "source": "Bayt",
       "deadline": "2026-12-27",
       "acceptability": "High",
       "visa": "Not stated",
       "cvPortfolio": "Game Artist CV + gameartist",
-      "notes": "⚠️ CHECK BEFORE APPLYING: May be the SAME Business Bay AI-fluent 3D Game Artist role you already applied to via Gulf Workforce on 22 Dec, re-listed via Caliberly/RIG with conflicting salary bands. Ask Caliberly for the employer name first — don't double-apply blindly. Do B·U·T digital first today.",
+      "notes": "Applied 2026-12-28 with CV v2 + transparency note disclosing 22 Dec Gulf Workforce application for similar Business Bay AI-fluent role; confirmation received, no reference number. Original warning: may be same employer via different recruiter.",
       "autoFollowUp": true,
       "createdAt": 1798207199000,
-      "description": "Caliberly is recruiting a Dubai-based Game Artist to create production-ready 2D and 3D assets for interactive games in Unity and/or Unreal Engine. Work spans characters, environments, props, interface elements, textures, materials, models, rigging, skinning, animation support and particle or visual effects. You would import and configure assets in-engine, set up scenes, lighting, shaders and rendering, optimise for real-time performance and target platforms, maintain visual consistency, organise files and version control, and collaborate with designers, developers, animators and art direction through reviews and milestones. Requirements include two to five years in game art, 3D modelling or digital asset creation, hands-on Unity/Unreal experience, a strong portfolio, and proficiency with tools such as Blender, Maya, 3ds Max, ZBrush, Substance Painter or Photoshop. PBR, UVs, texturing, lighting and optimisation knowledge are expected; animation, rigging, shaders or VFX are advantages. A relevant degree or diploma is preferred. The listing promises competitive pay based on experience; the lead notes a mirror salary of AED 90,000–150,000 per year and warns this may duplicate a Business Bay role already applied to, so confirm the employer before applying."
+      "description": "Caliberly is recruiting a Dubai-based Game Artist to create production-ready 2D and 3D assets for interactive games in Unity and/or Unreal Engine. Work spans characters, environments, props, interface elements, textures, materials, models, rigging, skinning, animation support and particle or visual effects. You would import and configure assets in-engine, set up scenes, lighting, shaders and rendering, optimise for real-time performance and target platforms, maintain visual consistency, organise files and version control, and collaborate with designers, developers, animators and art direction through reviews and milestones. Requirements include two to five years in game art, 3D modelling or digital asset creation, hands-on Unity/Unreal experience, a strong portfolio, and proficiency with tools such as Blender, Maya, 3ds Max, ZBrush, Substance Painter or Photoshop. PBR, UVs, texturing, lighting and optimisation knowledge are expected; animation, rigging, shaders or VFX are advantages. A relevant degree or diploma is preferred. The listing promises competitive pay based on experience; the lead notes a mirror salary of AED 90,000–150,000 per year and warns this may duplicate a Business Bay role already applied to, so confirm the employer before applying.",
+      "appliedDate": "2026-12-28"
     },
     {
       "id": "muse_propvr-senior-unreal-artist-lead-real-time-3d-vr-ar",
