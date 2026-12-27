@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-26.2",
-  "updatedAt": "2026-12-26T19:23:00+05:30",
-  "count": 40,
+  "version": "2026-12-27.1",
+  "updatedAt": "2026-12-27T10:41:50+05:30",
+  "count": 41,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -652,8 +652,28 @@
       "description": "Kluge Interactive, the immersive VR studio behind Synth Riders, is hiring a Mid/Senior Technical Artist, fully remote as a contractor with a rate based on experience and possible full-time conversion, live-checked 26 Dec 2026 on Hitmarker. You would work with art, design and programming teams on VR and mobile titles, create and optimise shaders, materials and lighting for environments and characters, build tools and scripts for art/animation pipelines, and troubleshoot technical art issues. Minimum requirements: mobile game development and mobile optimisation experience, 2-3 years in a similar role, 5+ years with Unity, asset-creation skills, and full proficiency in Blender as the mandatory tool, across realistic to stylised directions. VR experience, scripting, and asset optimisation are desired. Unity, Blender, shaders and VR are direct fits; gaps are the mobile-game-development requirement, and the contractor rate and India eligibility are not stated, so verify before applying."
     },
     {
-      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "id": "muse_rocket-game-talent-senior-environment-artist-unity-contract",
       "rank": 34,
+      "role": "Senior Environment Artist (Unity, contract)",
+      "company": "Rocket Game Talent (client unnamed)",
+      "location": "Fully remote (US East Coast client, distributed team)",
+      "url": "https://www.linkedin.com/posts/fionacherbak_gamedevjobs-environmentart-3dartist-activity-7536065974853214208-N5Rn",
+      "salary": "Not listed",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "LinkedIn hiring post - live-checked 27 Dec",
+      "deadline": "No deadline (starts mid-Jan 2027)",
+      "acceptability": "Medium",
+      "visa": "No (remote contract)",
+      "cvPortfolio": "Environment Artist CV + harish-portfolio-3d",
+      "notes": "Live-verified post 27 Dec (published 8 Dec). 5-6 month remote contract, possible extension, premium single-player first-person adventure mystery in Unity for PC: own hard-surface architecture end to end, modular kits, clean topology, shader-driven texturing, performance-ready assets from period photos/maps/blueprints; Blender preferred. Fit: modular environments, Blender, Unity, shaders. Gaps: 5+ yrs environment art with at least one shipped title required, period/Beaux-Arts architecture extra credit, client unnamed, rate and India eligibility not stated - verify before sharing documents. Apply via contact in post.",
+      "autoFollowUp": true,
+      "createdAt": 1798348448210,
+      "description": "Rocket Game Talent is seeking a Senior Environment Artist for an unnamed U.S. East Coast client studio building a single-player, premium first-person adventure mystery in Unity for PC, per a LinkedIn hiring post published 8 Dec 2026 and live-checked 27 Dec. The team is distributed; it is a remote contract for 5-6 months with possible extension, starting mid-January 2027 at full-time hours to start. You would own hard-surface architecture end to end from block-out to final: modular kits, clean topology, shader-driven texturing and performance-ready assets built from an archive of period photographs, maps and blueprints, alongside an Art Lead who models too. Requirements: 5+ years of environment art with at least one shipped title, expert hard-surface and architectural modeling with Blender preferred (Maya or 3ds Max welcome), and Unity or transferable Unreal experience; Beaux-Arts or neoclassical architecture, ZBrush ornament and Unity lighting are extra credit. Modular environments, Blender, Unity and shader texturing are direct fits; gaps are the shipped-title requirement, the unnamed client, and no rate or India eligibility stated, so verify employer, rate and eligibility before sharing documents. Apply via the contact in the post."
+    },
+    {
+      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "rank": 35,
       "role": "Creature & World Artist / 3D Artist (Mid/Senior) - BELTFED",
       "company": "Hello World Studios",
       "location": "Abu Dhabi WFH",
@@ -673,7 +693,7 @@
     },
     {
       "id": "muse_stantec-3d-interior-visualizer",
-      "rank": 35,
+      "rank": 36,
       "role": "3D Interior Visualizer",
       "company": "Stantec",
       "location": "Dubai",
@@ -692,7 +712,7 @@
     },
     {
       "id": "muse_jobgether-partner-ai-native-game-dev-or-artist",
-      "rank": 36,
+      "rank": 37,
       "role": "AI-Native Game Dev or Artist",
       "company": "Jobgether (partner)",
       "location": "UAE/Dubai",
@@ -712,7 +732,7 @@
     },
     {
       "id": "muse_adgeco-group-3d-visualizer-architect",
-      "rank": 37,
+      "rank": 38,
       "role": "3D Visualizer Architect",
       "company": "Adgeco Group",
       "location": "Abu Dhabi",
@@ -732,7 +752,7 @@
     },
     {
       "id": "muse_skills-hub-recruitment-client-2d-3d-web-and-app-developer-project",
-      "rank": 38,
+      "rank": 39,
       "role": "2D & 3D Web and App Developer (project)",
       "company": "Skills Hub Recruitment (client)",
       "location": "UAE remote, contract",
@@ -752,7 +772,7 @@
     },
     {
       "id": "muse_fuse-energy-motion-designer-art-director",
-      "rank": 39,
+      "rank": 40,
       "role": "Motion Designer / Art Director",
       "company": "Fuse Energy",
       "location": "Dubai",
@@ -772,7 +792,7 @@
     },
     {
       "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
-      "rank": 40,
+      "rank": 41,
       "role": "3D Game Artist (AI-Fluent)",
       "company": "Client of Gulf Workforce",
       "location": "Dubai",
