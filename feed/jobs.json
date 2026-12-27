@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-27.1",
-  "updatedAt": "2026-12-27T10:41:50+05:30",
-  "count": 41,
+  "version": "2026-12-27.2",
+  "updatedAt": "2026-12-27T19:23:21+05:30",
+  "count": 42,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -791,8 +791,28 @@
       "description": "Fuse Energy, an energy startup building solar, battery, hardware and grid infrastructure, is hiring a full-time Motion Designer / Art Director in Dubai. The role brings product and hardware reveals, title sequences, brand films and social or campaign animations to life, with substantial 3D and motion work drawn from the company's hardware, robotics and generation projects. You would create high-quality 2D and 3D motion design for marketing campaigns, performance ads, product reveals, social content and digital experiences, define the visual look for key brand moments, and build functional product visualisations that explain complex products. Custom 3D assets, illustrations, icons and characters, ownership from brief to delivery, collaboration with product, growth, content and engineering teams, and refining work through audience insight and creative testing are all part of the job. Requirements are five or more years in motion design, 3D or visual design with a portfolio showing exceptional craft, strong motion and 3D skills, and excellent taste in composition, lighting, materials, typography and storytelling. Salary is not specified; benefits mention competitive pay, equity eligibility, bonuses and private health insurance."
     },
     {
-      "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
+      "id": "muse_3dma-unity-level-artist-freelance",
       "rank": 41,
+      "role": "Unity Level Artist (Freelance)",
+      "company": "3DMA",
+      "location": "Remote worldwide",
+      "url": "https://www.linkedin.com/posts/3dmilitaryassets_hiring-gamedev-unity-activity-7535844601501298688-Mdlz",
+      "salary": "Not listed (rates discussed privately)",
+      "stage": "To Apply",
+      "priority": "Medium-Low",
+      "source": "LinkedIn hiring post - live-checked 27 Dec",
+      "deadline": "No deadline",
+      "acceptability": "Medium-Low",
+      "visa": "No (remote freelance)",
+      "cvPortfolio": "Environment Artist CV + harish-portfolio-3d",
+      "notes": "Live-verified post 27 Dec (published 7 Dec). Ongoing freelance: set dressing for realistic military shooter (NDA) in Unity HDRP, lived-in/readable spaces. Fit: environment set dressing, modular kits, Unity HDRP/lighting. Gaps: realistic military portfolio expected, rate + hours not stated - confirm rate/scope before test work. Apply by email per post with portfolio attached (emails without portfolio not reviewed). Weapon Artist role in same post is US-only - not applicable.",
+      "autoFollowUp": true,
+      "createdAt": 1798379673303,
+      "description": "3DMA, which builds authentic game-ready military assets shipped in titles including Ready Or Not, Bellum and Operator, is hiring a freelance Unity Level Artist, remote worldwide, per a LinkedIn hiring post published 7 Dec 2026 and live-checked 27 Dec. The work is set dressing for a realistic military shooter under NDA in Unity HDRP: creating spaces that feel lived-in, believable and readable in gameplay. It is ongoing freelance; rates are discussed privately and no rate, hours or deadline are stated in the post, so confirm rate and scope before any test work. To apply, email the address in the post with subject 'Level Artist - [your name]' and attach your portfolio; emails without a portfolio will not be reviewed. Fit for Saul: environment set dressing, modular environment kits, Unity HDRP scene assembly, lighting and optimisation. Gap: a realistic military environment portfolio will likely be expected. The second role in the same post, Weapon Artist, is open to US-based artists only and is not applicable."
+    },
+    {
+      "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
+      "rank": 42,
       "role": "3D Game Artist (AI-Fluent)",
       "company": "Client of Gulf Workforce",
       "location": "Dubai",
