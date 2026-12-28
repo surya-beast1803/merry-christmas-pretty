@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-28.2",
-  "updatedAt": "2026-12-28T11:26:11+05:30",
-  "count": 45,
+  "version": "2026-12-28.3",
+  "updatedAt": "2026-12-28T15:30:00+05:30",
+  "count": 46,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -749,8 +749,29 @@
       "description": "Amber Studio is building a project-based talent pool for 3D Generalists for future paid partnerships; a specific position may not be available immediately. Work covers interpreting concepts into high-quality 3D models/sculpts, high-poly modelling, clean game-ready low/mid-poly topology with efficient UVs, PBR texturing in Photoshop/Substance Painter, rigging and animation support, LOD and memory optimisation, and exporting/integrating assets into Unity or Unreal Engine 5. Requirements include strong polygonal modelling, PBR workflow, engine familiarity, and 3-5 years in the videogame industry with at least 3 credited games. Software listed: Maya, 3ds Max, Blender or equivalent, UE5 and Unity, ZBrush, Photoshop, Substance Painter, Substance Designer a plus. Apply with CV, cover letter and reel/portfolio. Competitive project-based compensation, no salary figure or deadline stated. Verified live 28 Dec 2026."
     },
     {
-      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
       "rank": 37,
+      "id": "muse_bitwise-alchemy-senior-technical-artist",
+      "role": "Senior Technical Artist",
+      "company": "Bitwise Alchemy",
+      "location": "Remote worldwide (contract)",
+      "url": "https://djinni.co/jobs/862242-senior-technical-artist/",
+      "salary": "Not listed ($$ band on Djinni)",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "Djinni - live-verified 28 Dec",
+      "deadline": "No deadline",
+      "acceptability": "Medium",
+      "visa": "No (remote contract worldwide)",
+      "cvPortfolio": "Technical Artist CV + gameartist",
+      "category": "remote",
+      "notes": "Live-verified 28 Dec 2026 on Djinni listing. Remote-only consulting studio for AAA/game-tech partners; can contract worldwide, no core hours, ~160h/mo cap. Fit: UE5 Material Editor/shader authoring, HLSL, real-time rendering/performance budgets, Blender/Substance DCC. Gaps: Python/Blueprints tooling (Python basic), C++/Niagara/Houdini nice-to-haves, shipped AAA titles nice-to-have. Salary not listed - confirm rate/contract terms before test work.",
+      "autoFollowUp": true,
+      "createdAt": 1798450834004,
+      "description": "Bitwise Alchemy is a remote-only consulting studio solving technical problems for AAA studios and game-tech companies, and can contract worldwide with no core hours and a roughly 160-hour monthly cap. This Senior Technical Artist bridges art and engineering, building shaders, tools and pipelines that keep games running fast. Core needs are strong Unreal Engine UE4/UE5 experience, especially Material Editor and shader authoring, solid real-time rendering and performance-budget understanding, and scripting for tools and automation in Python or Blueprints. Nice-to-haves include HLSL, C++, Niagara VFX, procedural content with PCG or Houdini, Lumen/Nanite lighting, profiling with Unreal Insights or RenderDoc, rigging and DCC pipelines across Maya, Blender, Houdini and Substance, multi-platform work, and shipped AAA titles. No salary or deadline is listed."
+    },
+    {
+      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "rank": 38,
       "role": "Creature & World Artist / 3D Artist (Mid/Senior) - BELTFED",
       "company": "Hello World Studios",
       "location": "Abu Dhabi WFH",
@@ -771,7 +792,7 @@
     },
     {
       "id": "muse_stantec-3d-interior-visualizer",
-      "rank": 38,
+      "rank": 39,
       "role": "3D Interior Visualizer",
       "company": "Stantec",
       "location": "Dubai",
@@ -791,7 +812,7 @@
     },
     {
       "id": "muse_jobgether-partner-ai-native-game-dev-or-artist",
-      "rank": 39,
+      "rank": 40,
       "role": "AI-Native Game Dev or Artist",
       "company": "Jobgether (partner)",
       "location": "UAE/Dubai",
@@ -812,7 +833,7 @@
     },
     {
       "id": "muse_adgeco-group-3d-visualizer-architect",
-      "rank": 40,
+      "rank": 41,
       "role": "3D Visualizer Architect",
       "company": "Adgeco Group",
       "location": "Abu Dhabi",
@@ -833,7 +854,7 @@
     },
     {
       "id": "muse_skills-hub-recruitment-client-2d-3d-web-and-app-developer-project",
-      "rank": 41,
+      "rank": 42,
       "role": "2D & 3D Web and App Developer (project)",
       "company": "Skills Hub Recruitment (client)",
       "location": "UAE remote, contract",
@@ -854,7 +875,7 @@
     },
     {
       "id": "muse_fuse-energy-motion-designer-art-director",
-      "rank": 42,
+      "rank": 43,
       "role": "Motion Designer / Art Director",
       "company": "Fuse Energy",
       "location": "Dubai",
@@ -875,7 +896,7 @@
     },
     {
       "id": "muse_3dma-unity-level-artist-freelance",
-      "rank": 43,
+      "rank": 44,
       "role": "Unity Level Artist (Freelance)",
       "company": "3DMA",
       "location": "Remote worldwide",
@@ -895,7 +916,7 @@
       "category": "remote"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "muse_promorte-freelance-ue5-artist",
       "role": "Freelance UE5 Artist",
       "company": "Promorte",
@@ -917,7 +938,7 @@
     },
     {
       "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
-      "rank": 45,
+      "rank": 46,
       "role": "3D Game Artist (AI-Fluent)",
       "company": "Client of Gulf Workforce",
       "location": "Dubai",
