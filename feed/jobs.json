@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-29.1",
-  "updatedAt": "2026-12-29T10:41:50+05:30",
-  "count": 48,
+  "version": "2026-12-29.2",
+  "updatedAt": "2026-12-29T15:08:46+05:30",
+  "count": 49,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -812,8 +812,29 @@
       "description": "fal, the generative media platform, is hiring a full-time AI-Native Game Developer or Artist (Remote-Global; India listed as eligible) to build playable games, environments and showcase pieces end to end using fal image, video, 3D, audio and world models alongside Unreal, Unity, Godot, Blender and Substance Painter. The role designs AI-native production pipelines from concept to 3D asset, image to texture/material and video to animation, gets results running in-engine, stress-tests new models, prototypes scripts/plugins/ComfyUI-style graphs, and publishes devlogs/breakdowns. Needs 5+ years in game development, environment/character art, technical art, CGI/VFX or related field with shipped/production work, production-ready asset knowledge (topology, UVs, PBR, rigging/animation basics, lighting, performance budgets), daily generative-AI use in a real workflow, and comfort with AI coding tools in Python/Blueprints/C#. ComfyUI/LoRA/fine-tuning, pipeline/tool building, an audience, or a shipped indie game are pluses. Salary not listed; visa sponsorship and San Francisco relocation help offered."
     },
     {
-      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "id": "muse_ilogos-3d-environment-artist-stylized-mobile",
       "rank": 40,
+      "role": "3D Environment Artist (Stylized / Mobile Games)",
+      "company": "iLogos Game Studios",
+      "location": "Worldwide remote",
+      "url": "https://jobvfx.com/jobs/environment-artist-gibraltar-november-24-2026-ilogos-game-studios",
+      "salary": "Not listed",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "Listing page - live-verified 29 Dec",
+      "deadline": "No deadline (posted 24 Nov 2026; aggregator 25 Jan 2027 unverified)",
+      "acceptability": "Medium",
+      "visa": "No (remote worldwide, India eligible)",
+      "cvPortfolio": "Environment CV + 3d portfolio / gameartist AI proof",
+      "category": "remote",
+      "notes": "Live-verified 29 Dec 2026 on listing page (posted 24-25 Nov 2026); work remotely from anywhere in the world, flexible hours. Fit: 3+ yrs environment art, modular kits/trim sheets/texture atlases, Unity-ready assets, real-time optimisation (poly/draw calls/texture memory), AI-assisted 3D workflows. Gaps: stylized mobile multiplayer shooter portfolio (Tim Burton-inspired amusement park) vs Saul's realistic XR/simulation-led work; advanced/custom AI workflow proof still being built (ComfyUI basic); mobile F2P map experience. Salary not listed; aggregator mirror deadline 25 Jan 2027 unverified - confirm on apply route. Distinct from iLogos Unity Technical Artist part-time lead rank 26.",
+      "autoFollowUp": true,
+      "createdAt": 1798537256372,
+      "description": "iLogos Game Studios is hiring a 3D Environment Artist (stylized/mobile games) to build a distinctive atmospheric world for a 16-player F2P multiplayer FPS/mini battle royale in Unity, with a dark whimsical Tim Burton-inspired amusement-park setting readable on mobile and browser. You would create stylized environments and props, model attractions, buildings, modular kits, terrain and props, and own the full pipeline: modelling, UV mapping, baking, stylized texturing and materials, with modular workflows, trim sheets, texture atlases and reusable libraries. Assets must be optimised for mobile/browser (polygon budgets, draw calls, texture memory, material complexity) and delivered Unity-ready, with scene assembly and polishing in Unity alongside concept, level design and art lead. Requirements: 3+ years as a 3D Environment Artist in games, strong stylized modular portfolio, modelling/UV/baking/texturing/materials, modular production, real-time optimisation, Unity import experience, composition/environmental storytelling, and advanced hands-on AI-assisted 3D production workflows you can demonstrate. Mobile multiplayer maps, level-art assembly, Unity URP/mobile optimisation and outsourcing experience are pluses. Work remotely from anywhere in the world with flexible hours; salary not listed, no deadline on listing (aggregator mirror says 25 Jan 2027, unverified)."
+    },
+    {
+      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "rank": 41,
       "role": "Creature & World Artist / 3D Artist (Mid/Senior) - BELTFED",
       "company": "Hello World Studios",
       "location": "Abu Dhabi WFH",
@@ -834,7 +855,7 @@
     },
     {
       "id": "muse_stantec-3d-interior-visualizer",
-      "rank": 41,
+      "rank": 42,
       "role": "3D Interior Visualizer",
       "company": "Stantec",
       "location": "Dubai",
@@ -854,7 +875,7 @@
     },
     {
       "id": "muse_jobgether-partner-ai-native-game-dev-or-artist",
-      "rank": 42,
+      "rank": 43,
       "role": "AI-Native Game Dev or Artist",
       "company": "Jobgether (partner)",
       "location": "UAE/Dubai",
@@ -875,7 +896,7 @@
     },
     {
       "id": "muse_adgeco-group-3d-visualizer-architect",
-      "rank": 43,
+      "rank": 44,
       "role": "3D Visualizer Architect",
       "company": "Adgeco Group",
       "location": "Abu Dhabi",
@@ -896,7 +917,7 @@
     },
     {
       "id": "muse_skills-hub-recruitment-client-2d-3d-web-and-app-developer-project",
-      "rank": 44,
+      "rank": 45,
       "role": "2D & 3D Web and App Developer (project)",
       "company": "Skills Hub Recruitment (client)",
       "location": "UAE remote, contract",
@@ -917,7 +938,7 @@
     },
     {
       "id": "muse_fuse-energy-motion-designer-art-director",
-      "rank": 45,
+      "rank": 46,
       "role": "Motion Designer / Art Director",
       "company": "Fuse Energy",
       "location": "Dubai",
@@ -938,7 +959,7 @@
     },
     {
       "id": "muse_3dma-unity-level-artist-freelance",
-      "rank": 46,
+      "rank": 47,
       "role": "Unity Level Artist (Freelance)",
       "company": "3DMA",
       "location": "Remote worldwide",
@@ -958,7 +979,7 @@
       "category": "remote"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": "muse_promorte-freelance-ue5-artist",
       "role": "Freelance UE5 Artist",
       "company": "Promorte",
@@ -980,7 +1001,7 @@
     },
     {
       "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
-      "rank": 48,
+      "rank": 49,
       "role": "3D Game Artist (AI-Fluent)",
       "company": "Client of Gulf Workforce",
       "location": "Dubai",
