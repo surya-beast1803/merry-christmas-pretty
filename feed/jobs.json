@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-28.4",
-  "updatedAt": "2026-12-28T19:23:21+05:30",
-  "count": 47,
+  "version": "2026-12-29.1",
+  "updatedAt": "2026-12-29T10:41:50+05:30",
+  "count": 48,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -791,8 +791,29 @@
       "description": "Treat App is a small mobile game studio with a live Unity product and about 25 people worldwide, core team in Israel and distributed members across Europe, Asia and North America; player progress supports real shelter dogs. This fully remote full-time Technical Artist owns technical execution of art in the Unity mobile game, working core hours 09:30-18:30 Israel time between art and frontend development. Work covers implementing UI, 2D/3D assets, animations and VFX, materials, shaders, particles, prefabs and import settings, optimising shaders, textures, VFX and atlases for mobile, and maintaining a scalable art/Unity pipeline. Needs 4+ years as a Unity technical artist, URP and mobile performance, uGUI, Shader Graph, VFX Graph and Unity animation; HLSL/GLSL, Blender/Maya, Substance Painter and basic C# are bonuses. Compensation follows regional market standards; no deadline listed."
     },
     {
-      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "id": "muse_fal-ai-native-game-developer-or-artist",
       "rank": 39,
+      "role": "AI-Native Game Developer or Artist",
+      "company": "fal",
+      "location": "Remote - Global (India eligible)",
+      "url": "https://jobs.ashbyhq.com/fal-ai/753e484e-64ed-498e-85eb-263319827da3",
+      "salary": "Not listed",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "fal Ashby careers - live-verified 29 Dec",
+      "deadline": "No deadline",
+      "acceptability": "Medium",
+      "visa": "Visa sponsorship + SF relocation offered",
+      "cvPortfolio": "Game/AI CV + gameartist",
+      "category": "remote",
+      "notes": "Live-verified 29 Dec 2026 on fal official Ashby page (posted 8 Dec 2026, full-time). Remote-Global per listing mirrors; India listed among eligible countries. Fit: 5+ yrs environment/technical art, AI-assisted workflows finished manually, Unity/Unreal, Blender/Substance, production-ready assets (topology/UV/PBR/LOD/performance). Gaps: shipped game / solo indie release, ComfyUI/LoRA/fine-tuning and Python tooling are basic only, public devlog/audience proof. Salary not listed. Visa sponsorship + San Francisco relocation offered.",
+      "autoFollowUp": true,
+      "createdAt": 1798521060000,
+      "description": "fal, the generative media platform, is hiring a full-time AI-Native Game Developer or Artist (Remote-Global; India listed as eligible) to build playable games, environments and showcase pieces end to end using fal image, video, 3D, audio and world models alongside Unreal, Unity, Godot, Blender and Substance Painter. The role designs AI-native production pipelines from concept to 3D asset, image to texture/material and video to animation, gets results running in-engine, stress-tests new models, prototypes scripts/plugins/ComfyUI-style graphs, and publishes devlogs/breakdowns. Needs 5+ years in game development, environment/character art, technical art, CGI/VFX or related field with shipped/production work, production-ready asset knowledge (topology, UVs, PBR, rigging/animation basics, lighting, performance budgets), daily generative-AI use in a real workflow, and comfort with AI coding tools in Python/Blueprints/C#. ComfyUI/LoRA/fine-tuning, pipeline/tool building, an audience, or a shipped indie game are pluses. Salary not listed; visa sponsorship and San Francisco relocation help offered."
+    },
+    {
+      "id": "muse_hello-world-studios-3d-artist-mid-senior-beltfed",
+      "rank": 40,
       "role": "Creature & World Artist / 3D Artist (Mid/Senior) - BELTFED",
       "company": "Hello World Studios",
       "location": "Abu Dhabi WFH",
@@ -813,7 +834,7 @@
     },
     {
       "id": "muse_stantec-3d-interior-visualizer",
-      "rank": 40,
+      "rank": 41,
       "role": "3D Interior Visualizer",
       "company": "Stantec",
       "location": "Dubai",
@@ -833,7 +854,7 @@
     },
     {
       "id": "muse_jobgether-partner-ai-native-game-dev-or-artist",
-      "rank": 41,
+      "rank": 42,
       "role": "AI-Native Game Dev or Artist",
       "company": "Jobgether (partner)",
       "location": "UAE/Dubai",
@@ -854,7 +875,7 @@
     },
     {
       "id": "muse_adgeco-group-3d-visualizer-architect",
-      "rank": 42,
+      "rank": 43,
       "role": "3D Visualizer Architect",
       "company": "Adgeco Group",
       "location": "Abu Dhabi",
@@ -875,7 +896,7 @@
     },
     {
       "id": "muse_skills-hub-recruitment-client-2d-3d-web-and-app-developer-project",
-      "rank": 43,
+      "rank": 44,
       "role": "2D & 3D Web and App Developer (project)",
       "company": "Skills Hub Recruitment (client)",
       "location": "UAE remote, contract",
@@ -896,7 +917,7 @@
     },
     {
       "id": "muse_fuse-energy-motion-designer-art-director",
-      "rank": 44,
+      "rank": 45,
       "role": "Motion Designer / Art Director",
       "company": "Fuse Energy",
       "location": "Dubai",
@@ -917,7 +938,7 @@
     },
     {
       "id": "muse_3dma-unity-level-artist-freelance",
-      "rank": 45,
+      "rank": 46,
       "role": "Unity Level Artist (Freelance)",
       "company": "3DMA",
       "location": "Remote worldwide",
@@ -937,7 +958,7 @@
       "category": "remote"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "id": "muse_promorte-freelance-ue5-artist",
       "role": "Freelance UE5 Artist",
       "company": "Promorte",
@@ -959,7 +980,7 @@
     },
     {
       "id": "muse_client-of-gulf-workforce-3d-game-artist-ai-fluent",
-      "rank": 47,
+      "rank": 48,
       "role": "3D Game Artist (AI-Fluent)",
       "company": "Client of Gulf Workforce",
       "location": "Dubai",
