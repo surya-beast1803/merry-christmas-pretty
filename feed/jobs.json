@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30.4",
+  "version": "2026-12-30.5",
   "updatedAt": "2026-12-30T11:50:00+05:30",
   "count": 50,
   "leads": [
@@ -1027,8 +1027,8 @@
       "rank": 50,
       "role": "Designer XR",
       "company": "Jacobs",
-      "location": "Check listing",
-      "url": "",
+      "location": "Mumbai/Bengaluru hybrid",
+      "url": "https://www.linkedin.com/jobs/view/designer-xr-at-jacobs-4482867010",
       "salary": "Not listed",
       "stage": "To Apply",
       "priority": "Medium",
@@ -1040,7 +1040,7 @@
       "notes": "LinkedIn alert 2026-12-29, verify live.",
       "autoFollowUp": true,
       "createdAt": 1798620000000,
-      "description": "Jacobs Designer XR from LinkedIn job alert, verify location/requirements live before applying.",
+      "description": "Jacobs mid-level Designer XR, 3D Visualization & Digital Experiences, UE5/Unity XR for infrastructure/digital twins, 3-6 years, hybrid India.",
       "category": "remote"
     }
   ]
