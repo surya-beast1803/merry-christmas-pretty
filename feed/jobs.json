@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-30.3",
+  "version": "2026-12-30.4",
   "updatedAt": "2026-12-30T11:50:00+05:30",
-  "count": 49,
+  "count": 50,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -1021,6 +1021,27 @@
       "followUpDate": "2026-12-28",
       "description": "This Dubai role, recruited by Gulf Workforce for an unnamed client, is for an AI-fluent 3D Game Artist creating game-ready characters, props and environments. Responsibilities include modelling, texturing and implementing assets in Unity or Unreal Engine, maintaining PBR workflows and real-time performance standards, and collaborating with the art director and development team. AI tools are used for concept references and material exploration, AI-generated assets are refined to production quality, and reusable prompts and workflows are built for the team. Requirements are three or more years of professional 3D game art experience, or strong production-quality personal work with at least two years professionally, plus a portfolio of game-ready assets. Tool expectations cover Blender or Maya, Substance Painter, Photoshop and ZBrush, knowledge of Unity or Unreal, practical AI-assisted workflow experience, fluent English, and being UAE-based or willing to relocate. Pay was AED 14,000–22,000/month with employer-paid visa, medical insurance, Emirates ID processing and relocation costs. The listing appears closed, consistent with the lead's closed-24-Dec note.",
       "category": "uae"
+    },
+    {
+      "id": "muse_jacobs-designer-xr",
+      "rank": 50,
+      "role": "Designer XR",
+      "company": "Jacobs",
+      "location": "Check listing",
+      "url": "",
+      "salary": "Not listed",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "LinkedIn Gmail alert",
+      "deadline": "No deadline",
+      "acceptability": "Medium",
+      "visa": "Not stated",
+      "cvPortfolio": "VR/XR CV + VR portfolio",
+      "notes": "LinkedIn alert 2026-12-29, verify live.",
+      "autoFollowUp": true,
+      "createdAt": 1798620000000,
+      "description": "Jacobs Designer XR from LinkedIn job alert, verify location/requirements live before applying.",
+      "category": "remote"
     }
   ]
 }
