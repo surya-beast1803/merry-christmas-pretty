@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-30.6",
-  "updatedAt": "2026-12-30T15:18:30+05:30",
-  "count": 53,
+  "version": "2026-12-30.7",
+  "updatedAt": "2026-12-30T19:45:00+05:30",
+  "count": 55,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -1104,6 +1104,48 @@
       "autoFollowUp": true,
       "createdAt": 1798624110490,
       "description": "Grim Prophecy is an indie studio making a stylised dark fantasy third-person action game in Unity and is looking for senior contract 3D artists. They need characters, creatures, weapons, props and environment pieces, building a small group of specialists, so apply for the asset types you specialise in. Solid professional experience making game-ready assets, ideally on shipped titles, working independently from a brief. Style: stylised dark fantasy with strong silhouettes, optimised game-ready assets to per-asset budgets, clean topology, custom render workflow UV/mesh data, stylised PBR textures delivered as FBX ready for Unity, source files with every delivery. Terms: USD 40-65/hr budget with each asset paid at a quote agreed before work, paid test asset at full rate, asset-by-asset at first with bigger batches, ongoing work and potentially a full-time role, calls within reasonable GMT hours, starting as soon as possible. Apply by email per listing with portfolio (wireframes/texture breakdowns ideally), asset types, availability and rough quotes.",
+      "category": "remote"
+    },
+    {
+      "id": "muse_outlaws-vengeance-lead-environment-artist",
+      "rank": 54,
+      "role": "Lead Environment Artist (Unreal Engine 5)",
+      "company": "Outlaw's Vengeance",
+      "location": "Remote worldwide (Spain/France based, worldwide welcome)",
+      "url": "https://remotegamejobs.com/jobs/outlaw-s-vengeance-lead-environment-artist-unreal-engine-5-remote-job",
+      "salary": "Up to USD 3,200/month",
+      "stage": "To Apply",
+      "priority": "Medium",
+      "source": "Remote Game Jobs",
+      "deadline": "No deadline (published 2026-12-29)",
+      "acceptability": "Medium",
+      "visa": "No (remote contract)",
+      "cvPortfolio": "Environment CV + harish-portfolio-3d",
+      "notes": "Live-verified 2026-12-30 evening. Full-time contract min 12 months, immediate start, worldwide remote. Lead UE5 environments blockout to polish, modular architecture, lighting/composition, optimisation. Gaps: lead/mentoring ownership, sculpting + terrain/vegetation proof, modest ceiling for lead scope, EU preference possible. Apply email iggy@outlawsvengeance.com subject 'Lead Environment Artist - Your Name' with 2-3 strongest environment projects, contribution, in-engine footage/breakdowns, earliest start, monthly rate.",
+      "autoFollowUp": true,
+      "createdAt": 1798639546983,
+      "description": "Outlaw's Vengeance is an independent third-person stealth-action game in Unreal Engine 5 (inspired by Dune, Assassin's Creed and Dishonored) hiring a Lead Environment Artist, fully remote worldwide (team based in Spain/France, applications welcome worldwide), full-time contract minimum 12 months, immediate start, up to USD 3,200/month, no deadline stated, published 2026-12-29. You lead environments from blockout to final polish, establish visual identity and standards, build modular architecture, bespoke assets, props and materials, natural environments with terrain and vegetation, lighting, composition, atmosphere, set dressing and environmental storytelling, collaborating with Creative Director, Art Director and Level Design on parkour, stealth and navigation, integrating third-party assets, building scalable workflows and optimising for UE5 real-time performance. First milestone is a fully playable benchmark corner of the world. Needs an outstanding complete-environment portfolio, strong UE5 real-time environment production, composition/colour/lighting/scale, modelling, sculpting, texturing and materials, modular/architectural environments, optimisation/collision/rendering, and independent remote work; exceptional portfolios considered regardless of commercial credits. Apply by email to iggy@outlawsvengeance.com, subject 'Lead Environment Artist - Your Name', with 2-3 strongest environment projects, your individual contribution, in-engine footage/breakdowns if available, earliest start date and monthly rate.",
+      "category": "remote"
+    },
+    {
+      "id": "muse_hyro-games-2d-3d-game-artist",
+      "rank": 55,
+      "role": "2D/3D Game Artist (Casual/Hyper-Casual)",
+      "company": "HYRO GAMES FZCO",
+      "location": "UAE studio, remote implied (India eligibility not stated - verify)",
+      "url": "https://djinni.co/jobs/833535-2d-3d-game-artist-casual-hyper-casual-games/",
+      "salary": "Not listed",
+      "stage": "To Apply",
+      "priority": "Medium-Low",
+      "source": "Djinni (freelance/contract sweep)",
+      "deadline": "No deadline (live 2026-12-30)",
+      "acceptability": "Medium-Low",
+      "visa": "Not stated - verify relocation/remote eligibility",
+      "cvPortfolio": "Game/AI CV + harish-portfolio-gameartist",
+      "notes": "Live-verified 2026-12-30 evening. UAE-based studio, reliable remote communication required, India-eligibility/relocation and pay NOT stated - verify before applying. 2+ yrs game art. Gaps: casual/hyper-casual 2D/UI/icon style core, reskin/template volume. Apply via Djinni with portfolio showing casual/mobile art, shipped games, Unity experience.",
+      "autoFollowUp": true,
+      "createdAt": 1798639546983,
+      "description": "HYRO GAMES FZCO, a UAE-based studio, is hiring a 2D/3D Game Artist for casual/hyper-casual games via Djinni, live 2026-12-30, no pay or deadline stated, remote communication required but India-eligibility/relocation not stated - verify before applying. Needs 2+ years game art (2D art 2 years, 3D modelling 2 years, Unity 1 year, UI/UX 2 years listed). Work: create and reskin 2D/3D casual and hyper-casual art - characters, environments, props, UI and icons - for web/mobile Unity template games; work inside Unity importing assets, sprites, prefabs and materials, basic animation, simple VFX and UI layouts; app icons and store screenshots; no coding needed. Apply via the Djinni listing with a portfolio (ArtStation/Behance) showing casual/mobile art, shipped games and Unity experience.",
       "category": "remote"
     }
   ]
