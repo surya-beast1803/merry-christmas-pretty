@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-30.1",
-  "updatedAt": "2026-12-29T15:08:46+05:30",
+  "version": "2026-12-30.2",
+  "updatedAt": "2026-12-30T11:50:00+05:30",
   "count": 49,
   "leads": [
     {
@@ -207,7 +207,8 @@
       "autoFollowUp": true,
       "createdAt": 1798207198000,
       "description": "B·U·T digital in Dubai is hiring a Senior 3D Artist/Animator to work with an experienced international team on projects for large corporate clients. The role involves designing virtual environments in Unity and Unreal, producing realistic 3D models and animations, building dynamic and audiovisual content, and contributing to interactive presentations and applications. Conceptual thinking and seeing the wider project picture are emphasised, alongside close communication with developers and project managers to keep workflows smooth and delivery on time. Applicants need more than five years of professional 3D-art experience and a portfolio showing work in both Unity and Unreal Engine. Proficiency in modelling software such as Blender, Maya or 3ds Max is required, together with lighting, post-processing and visual-effects experience in both engines, strong Substance Painter/Designer and Photoshop texturing, PBR material workflows, and fluent spoken and written English. This is a full-time, on-site Dubai position. Relocation assistance and work-visa sponsorship are available for qualified international candidates. No salary is listed in the lead; it was live-checked as open on 25 December with over 100 applicants and LinkedIn Easy Apply.",
-      "category": "uae"
+      "category": "uae",
+      "appliedAt": "2026-12-30"
     },
     {
       "id": "muse_tojgames-mid-level-unity-developer",
