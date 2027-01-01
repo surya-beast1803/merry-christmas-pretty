@@ -1,7 +1,7 @@
 {
-  "version": "v2027-01-01.4",
-  "updatedAt": "2027-01-01T12:12:00+05:30",
-  "count": 56,
+  "version": "v2027-01-01.6",
+  "updatedAt": "2027-01-01T20:20:00+05:30",
+  "count": 34,
   "leads": [
     {
       "id": "muse_caliberly-game-artist-unity-unreal",
@@ -21,7 +21,7 @@
       "notes": "Applied 2026-12-28 with CV v2 + transparency note disclosing 22 Dec Gulf Workforce application for similar Business Bay AI-fluent role; confirmation received, no reference number. Original warning: may be same employer via different recruiter.",
       "autoFollowUp": true,
       "createdAt": 1798207199000,
-      "description": "Caliberly is recruiting a Dubai-based Game Artist to create production-ready 2D and 3D assets for interactive games in Unity and/or Unreal Engine. Work spans characters, environments, props, interface elements, textures, materials, models, rigging, skinning, animation support and particle or visual effects. You would import and configure assets in-engine, set up scenes, lighting, shaders and rendering, optimise for real-time performance and target platforms, maintain visual consistency, organise files and version control, and collaborate with designers, developers, animators and art direction through reviews and milestones. Requirements include two to five years in game art, 3D modelling or digital asset creation, hands-on Unity/Unreal experience, a strong portfolio, and proficiency with tools such as Blender, Maya, 3ds Max, ZBrush, Substance Painter or Photoshop. PBR, UVs, texturing, lighting and optimisation knowledge are expected; animation, rigging, shaders or VFX are advantages. A relevant degree or diploma is preferred. The listing promises competitive pay based on experience; the lead notes a mirror salary of AED 90,000\u2013150,000 per year and warns this may duplicate a Business Bay role already applied to, so confirm the employer before applying.",
+      "description": "Caliberly is recruiting a Dubai-based Game Artist to create production-ready 2D and 3D assets for interactive games in Unity and/or Unreal Engine. Work spans characters, environments, props, interface elements, textures, materials, models, rigging, skinning, animation support and particle or visual effects. You would import and configure assets in-engine, set up scenes, lighting, shaders and rendering, optimise for real-time performance and target platforms, maintain visual consistency, organise files and version control, and collaborate with designers, developers, animators and art direction through reviews and milestones. Requirements include two to five years in game art, 3D modelling or digital asset creation, hands-on Unity/Unreal experience, a strong portfolio, and proficiency with tools such as Blender, Maya, 3ds Max, ZBrush, Substance Painter or Photoshop. PBR, UVs, texturing, lighting and optimisation knowledge are expected; animation, rigging, shaders or VFX are advantages. A relevant degree or diploma is preferred. The listing promises competitive pay based on experience; the lead notes a mirror salary of AED 90,000–150,000 per year and warns this may duplicate a Business Bay role already applied to, so confirm the employer before applying.",
       "appliedDate": "2026-12-28",
       "category": "uae"
     },
@@ -113,7 +113,7 @@
       "id": "muse_b-u-t-digital-senior-3d-artist",
       "rank": 11,
       "role": "Senior 3D Artist",
-      "company": "B\u00b7U\u00b7T digital",
+      "company": "B·U·T digital",
       "location": "Dubai on-site",
       "url": "https://www.linkedin.com/jobs/view/4503166277/",
       "salary": "Not listed",
@@ -127,7 +127,7 @@
       "notes": "Applied 2026-12-30 LinkedIn Easy Apply CV v3, verified.",
       "autoFollowUp": true,
       "createdAt": 1798207198000,
-      "description": "B\u00b7U\u00b7T digital in Dubai is hiring a Senior 3D Artist/Animator to work with an experienced international team on projects for large corporate clients. The role involves designing virtual environments in Unity and Unreal, producing realistic 3D models and animations, building dynamic and audiovisual content, and contributing to interactive presentations and applications. Conceptual thinking and seeing the wider project picture are emphasised, alongside close communication with developers and project managers to keep workflows smooth and delivery on time. Applicants need more than five years of professional 3D-art experience and a portfolio showing work in both Unity and Unreal Engine. Proficiency in modelling software such as Blender, Maya or 3ds Max is required, together with lighting, post-processing and visual-effects experience in both engines, strong Substance Painter/Designer and Photoshop texturing, PBR material workflows, and fluent spoken and written English. This is a full-time, on-site Dubai position. Relocation assistance and work-visa sponsorship are available for qualified international candidates. No salary is listed in the lead; it was live-checked as open on 25 December with over 100 applicants and LinkedIn Easy Apply.",
+      "description": "B·U·T digital in Dubai is hiring a Senior 3D Artist/Animator to work with an experienced international team on projects for large corporate clients. The role involves designing virtual environments in Unity and Unreal, producing realistic 3D models and animations, building dynamic and audiovisual content, and contributing to interactive presentations and applications. Conceptual thinking and seeing the wider project picture are emphasised, alongside close communication with developers and project managers to keep workflows smooth and delivery on time. Applicants need more than five years of professional 3D-art experience and a portfolio showing work in both Unity and Unreal Engine. Proficiency in modelling software such as Blender, Maya or 3ds Max is required, together with lighting, post-processing and visual-effects experience in both engines, strong Substance Painter/Designer and Photoshop texturing, PBR material workflows, and fluent spoken and written English. This is a full-time, on-site Dubai position. Relocation assistance and work-visa sponsorship are available for qualified international candidates. No salary is listed in the lead; it was live-checked as open on 25 December with over 100 applicants and LinkedIn Easy Apply.",
       "category": "uae",
       "appliedDate": "2026-12-30"
     },
@@ -270,7 +270,7 @@
       "acceptability": "Medium-High",
       "visa": "Not stated",
       "cvPortfolio": "VR/XR CV + VR portfolio",
-      "notes": "Live-verified post 25 Dec evening. 2-3 yrs, Unity 3D + Unreal, VR asset integration/optimisation - near-perfect fit, Saul overqualified. \u26a0\ufe0f Employer unnamed: verify legitimacy/visa before sharing documents. Apply via link in post.",
+      "notes": "Live-verified post 25 Dec evening. 2-3 yrs, Unity 3D + Unreal, VR asset integration/optimisation - near-perfect fit, Saul overqualified. ⚠️ Employer unnamed: verify legitimacy/visa before sharing documents. Apply via link in post.",
       "autoFollowUp": true,
       "createdAt": 1798208002000,
       "description": "A LinkedIn hiring post by Muzafar Ali (30 November 2026) seeks a 3D Designer in Abu Dhabi with 2-3 years of 3D modelling, asset creation and VR environment development, strong Unity 3D and Unreal skills, and experience integrating and optimising assets for VR. The employer is not named in the post and no salary, visa or deadline is stated; application is via the link in the post. Verify the employer's identity and relocation/visa terms before sharing documents.",
@@ -607,7 +607,7 @@
       "visa": "No (remote freelance)",
       "cvPortfolio": "Environment/Technical CV + 3d portfolio",
       "category": "remote",
-      "notes": "\u26a0\ufe0f UNVERIFIED: employer/domain could not be verified 28 Dec - verify company, domain, payment terms and apply route before sharing documents or doing test work; never pay fees. Freelance UE5, worldwide remote, deadline ~7 Jan 2027 per source. Ranked low despite deadline due to unverified domain.",
+      "notes": "⚠️ UNVERIFIED: employer/domain could not be verified 28 Dec - verify company, domain, payment terms and apply route before sharing documents or doing test work; never pay fees. Freelance UE5, worldwide remote, deadline ~7 Jan 2027 per source. Ranked low despite deadline due to unverified domain.",
       "autoFollowUp": true,
       "createdAt": 1798437371641,
       "description": "Promorte freelance UE5 artist lead, remote worldwide, with a reported deadline around 7 January 2027. WARNING: the employer and domain are unverified - confirm the company identity, official domain, payment terms and apply route before sharing documents or doing any test work, and never pay a fee to apply. Ranked low despite the near deadline because of the unverified domain. No salary or verified apply link recorded yet."
@@ -626,12 +626,12 @@
       "deadline": "Closed per AIM Gulf; conflicting mirrors (25 Dec)",
       "visa": "Visa + medical + relocation",
       "cvPortfolio": "Game/AI CV + gameartist",
-      "notes": "Applied 22 Dec via NaukriGulf. \u26a0\ufe0f Status conflict 25 Dec: AIM Gulf says applications closed, Gulf Workforce careers page still reachable, another mirror says apply before 8 Feb 2027. Closure not conclusively established; do not reapply. May overlap Caliberly/RIG. Verify employer/payment if they reply.",
+      "notes": "Applied 22 Dec via NaukriGulf. ⚠️ Status conflict 25 Dec: AIM Gulf says applications closed, Gulf Workforce careers page still reachable, another mirror says apply before 8 Feb 2027. Closure not conclusively established; do not reapply. May overlap Caliberly/RIG. Verify employer/payment if they reply.",
       "autoFollowUp": true,
       "createdAt": 1798207176000,
       "appliedDate": "2026-12-22",
       "followUpDate": "2026-12-28",
-      "description": "This Dubai role, recruited by Gulf Workforce for an unnamed client, is for an AI-fluent 3D Game Artist creating game-ready characters, props and environments. Responsibilities include modelling, texturing and implementing assets in Unity or Unreal Engine, maintaining PBR workflows and real-time performance standards, and collaborating with the art director and development team. AI tools are used for concept references and material exploration, AI-generated assets are refined to production quality, and reusable prompts and workflows are built for the team. Requirements are three or more years of professional 3D game art experience, or strong production-quality personal work with at least two years professionally, plus a portfolio of game-ready assets. Tool expectations cover Blender or Maya, Substance Painter, Photoshop and ZBrush, knowledge of Unity or Unreal, practical AI-assisted workflow experience, fluent English, and being UAE-based or willing to relocate. Pay was AED 14,000\u201322,000/month with employer-paid visa, medical insurance, Emirates ID processing and relocation costs. The listing appears closed, consistent with the lead's closed-24-Dec note.",
+      "description": "This Dubai role, recruited by Gulf Workforce for an unnamed client, is for an AI-fluent 3D Game Artist creating game-ready characters, props and environments. Responsibilities include modelling, texturing and implementing assets in Unity or Unreal Engine, maintaining PBR workflows and real-time performance standards, and collaborating with the art director and development team. AI tools are used for concept references and material exploration, AI-generated assets are refined to production quality, and reusable prompts and workflows are built for the team. Requirements are three or more years of professional 3D game art experience, or strong production-quality personal work with at least two years professionally, plus a portfolio of game-ready assets. Tool expectations cover Blender or Maya, Substance Painter, Photoshop and ZBrush, knowledge of Unity or Unreal, practical AI-assisted workflow experience, fluent English, and being UAE-based or willing to relocate. Pay was AED 14,000–22,000/month with employer-paid visa, medical insurance, Emirates ID processing and relocation costs. The listing appears closed, consistent with the lead's closed-24-Dec note.",
       "category": "uae"
     },
     {
