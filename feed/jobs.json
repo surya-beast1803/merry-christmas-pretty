@@ -1,5 +1,5 @@
 {
-  "version": "v2027-01-01.1",
+  "version": "v2027-01-01.2",
   "updatedAt": "2027-01-01T12:12:00+05:30",
   "count": 56,
   "leads": [
@@ -531,7 +531,7 @@
       "location": "Abu Dhabi on-site",
       "url": "https://jobs.ashbyhq.com/analog",
       "salary": "Not listed",
-      "stage": "To Apply",
+      "stage": "Applied",
       "priority": "Medium",
       "source": "Analog careers (Ashby)",
       "deadline": "No deadline",
@@ -541,7 +541,8 @@
       "autoFollowUp": true,
       "createdAt": 1798207191000,
       "description": "Analog is seeking a Senior 3D Art Generalist in Abu Dhabi as an individual contributor specialising in one or more areas such as environment, character, modelling, rigging, animation or technical art. The role centres on creating high-quality, realism-driven 3D assets that meet visual, technical and performance requirements, maintaining and improving existing art systems and assets, and driving innovative 3D solutions. You would work with cross-functional teams to identify and solve complex technical challenges, design and implement solutions for business and technical needs, and apply 3D art and design best practices, including user-centred design principles. Qualifications include a bachelor's degree in Art, Design or a related field, five-plus years of industry experience in 3D art and design, a strong portfolio, demonstrated realistic or realism-based work with high-quality examples, and proficiency in Maya, 3ds Max and Blender. Experience shipping 3D AAA games or AR/VR experiences is required. Strong problem-solving, independent and team working, and excellent communication and collaboration are also expected. The Ashby listing shows Abu Dhabi, on-site, full-time, posted 22 September 2026 and still listed among open roles when checked; no salary or visa terms are stated.",
-      "category": "uae"
+      "category": "uae",
+      "appliedDate": "2027-01-01"
     },
     {
       "id": "muse_ilogos-game-studios-unity-technical-artist-part-time",
