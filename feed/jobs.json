@@ -1,6 +1,6 @@
 {
-  "version": "v2027-01-01.6",
-  "updatedAt": "2027-01-01T20:20:00+05:30",
+  "version": "v2027-01-02.1",
+  "updatedAt": "2027-01-02T10:33:00+05:30",
   "count": 34,
   "leads": [
     {
@@ -55,7 +55,7 @@
       "location": "Dubai on-site",
       "url": "https://80.lv/jobs/art-director-3d-character-artist-at-piomotion",
       "salary": "Competitive (not listed)",
-      "stage": "To Apply",
+      "stage": "Applied",
       "priority": "Medium",
       "source": "LinkedIn / 80.lv / email",
       "deadline": "~2027-01-04",
@@ -65,7 +65,9 @@
       "autoFollowUp": true,
       "createdAt": 1798207196000,
       "description": "Piomotion FZCO, a small Dubai animation studio making films with Unreal Engine and MetaHuman Animator across animation, live action and virtual production, is hiring for a combined Art Director and 3D Character Artist role. As art director, you would define each project's visual identity with the director, shaping characters, environments, colour, lighting and cinematic style, developing concepts with the concept artist, briefing in-house and outsourced artists, reviewing work, and guiding the team from concept to final frame. Hands-on, you would design and build production-ready MetaHuman characters in MetaHuman Creator for real-time Unreal workflows, balancing style, believability and technical quality, and help improve the character-creation pipeline. Required experience includes 3D character modelling, openness to AI tools, independent working, and team planning, feedback and vendor experience. Software expectations are Unreal Engine, MetaHuman Creator, Blender or another DCC, and Photoshop or equivalent. Hair and fur grooming, outfit modelling and texturing, and Marvelous Designer are bonuses. The role is on-site in Dubai with a competitive but unlisted salary, autonomy and development opportunities; relocation is mentioned only by aggregators in the lead, not on this listing.",
-      "category": "uae"
+      "category": "uae",
+      "appliedDate": "2027-01-02",
+      "notes": "Applied 2027-01-02 via email careers@piomotion.com, CV v8 attached."
     },
     {
       "id": "muse_remote-labs-unity-developer",
